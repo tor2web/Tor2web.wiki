@@ -7,6 +7,6 @@ In this wiki you will find technical description on various Tor2web features, ho
 
 * [Configuring Tor2web]
 
-* [Maintaining a Tor2web node]
+* [[Maintaining a Tor2web node]]
 
 * [Development of Tor2web software]
