@@ -1,10 +1,5 @@
 # Intro
-
-# Requirements
-TODO (describe the requirement to setup a node)
-* Domain Name
-* Wildcard digital certificate
-* Fixed Public IP address
+This guide provide a complete overview of all the Tor2web configuration features, how to properly configure it, what to pay attention to
 
 # Setup SSL
 TODO (describe the ciphers to be used and PFS requirements)
