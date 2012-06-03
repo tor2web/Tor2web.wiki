@@ -4,10 +4,10 @@ This guide provide a complete overview of all the Tor2web configuration features
 # Setup SSL
 TODO (describe the ciphers to be used and PFS requirements)
 
-## NGINX option
+### NGINX option
 TODO (describe configuration and setup)
 
-## Built-in SSL
+### Built-in SSL
 TODO (describe configuration and setup for built-in SSL)
 
 <pre><code>
