@@ -20,24 +20,24 @@ sslcacert = certs/tor2web-intermediate.pem
 # Blocklist
 TODO (intro on blocklist and blocklist security/hashing)
 
-## Configuring Blocklist
+### Configuring Blocklist
 TODO (what to do and how to configure blocklist for hostname and URL, data format and comments, exception for clear-text blocklist)
 
 blocklist = blocklist.txt
 
-## Import blocklist 
+### Remotely importing blocklist 
 TODO (how to configure a remote URL to download blocklist)
 
-## Export Blocklist
+### Export Blocklist
 TODO (how to enable remote export of blocklist)
 
 # Internet Crawler
 TODO (explaination on why internet crawler are a sensitive matter for deep web)
 
-## Blocking Crawler with robots
+### Blocking Crawler with robots
 TODO (method to block robots.txt crawler)
 blockcrawl = True
 
-## Blocking Crawlers's User Agents
+### Blocking Crawlers's User Agents
 TODO (method to block directly Crawler and/or nasty UA)
 blocked_ua = blocked_ua.txt
