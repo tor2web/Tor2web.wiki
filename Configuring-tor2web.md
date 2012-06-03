@@ -1,14 +1,13 @@
 # Intro
 
 # Requirements
-
-## Domain Name
-
-## Wildcard digital certificate
-
-## Fixed Public IP address
+TODO (describe the requirement to setup a node)
+* Domain Name
+* Wildcard digital certificate
+* Fixed Public IP address
 
 # Setup SSL
+TODO (describe the ciphers to be used and PFS requirements)
 
 ## NGINX option
 TODO (describe configuration and setup)
@@ -39,9 +38,9 @@ TODO (how to enable remote export of blocklist)
 TODO (explaination on why internet crawler are a sensitive matter for deep web)
 
 ## Blocking Crawler with robots
-TODO
+TODO (method to block robots.txt crawler)
 blockcrawl = True
 
 ## Blocking Crawlers's User Agents
-TODO
+TODO (method to block directly Crawler and/or nasty UA)
 blocked_ua = blocked_ua.txt
