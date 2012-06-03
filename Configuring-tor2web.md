@@ -15,12 +15,12 @@ TODO (describe configuration and setup)
 ## Built-in SSL
 TODO (describe configuration and setup for built-in SSL)
 
-{{{
+<pre><code>
 sslenable = true
 sslcertfile = certs/tor2web.pem
 sslkeyfile = certs/tor2web.key
 sslcacert = certs/tor2web-intermediate.pem
-}}}
+</code></pre>
 
 # Blocklist
 TODO (intro on blocklist and blocklist security/hashing)
