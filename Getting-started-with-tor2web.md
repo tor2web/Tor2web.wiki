@@ -66,9 +66,7 @@ Change
         ./configure \
 
                 $(confflags) \
-
                 --prefix=/usr \
-
                 --mandir=\$${prefix}/share/man \
 
                 --infodir=\$${prefix}/share/info \
