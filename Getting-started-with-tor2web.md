@@ -76,13 +76,21 @@ Change
 ``
 
 To
+
         ./configure \
+
                 $(confflags) \
+
                 --prefix=/usr \
+
                 --mandir=\$${prefix}/share/man \
+
                 --infodir=\$${prefix}/share/info \
+
                 --localstatedir=/var \
+
                 --sysconfdir=/etc \
+
                 --enable-tor2web-mode
 
 Now apply patch for fixing the issues described on https://github.com/globaleaks/Tor2web-3.0/issues/31
