@@ -29,11 +29,9 @@ This build procedure expect to work on an debian or ubuntu system and it's based
 > vim /etc/apt/sources.list
 
 
-   deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
-
-   deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
-
-   deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
+        deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+        deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+        deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
 
 Apply vim regexp to substitute your distribution (in this example ubuntu oneiric):
 > :.,$s/<DISTRIBUTION>/oneiric
@@ -68,30 +66,19 @@ Change
                 $(confflags) \
                 --prefix=/usr \
                 --mandir=\$${prefix}/share/man \
-
                 --infodir=\$${prefix}/share/info \
-
                 --localstatedir=/var \
-
                 --sysconfdir=/etc
-
 
 To
 
         ./configure \
-
                 $(confflags) \
-
                 --prefix=/usr \
-
                 --mandir=\$${prefix}/share/man \
-
                 --infodir=\$${prefix}/share/info \
-
                 --localstatedir=/var \
-
                 --sysconfdir=/etc \
-
                 --enable-tor2web-mode
 
 Now apply patch for fixing the issues described on https://github.com/globaleaks/Tor2web-3.0/issues/31
