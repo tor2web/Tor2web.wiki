@@ -17,9 +17,6 @@ TODO (simpler situation)
 ### One domain, many nodes
 TODO (describe the DNS roundrobin and issues with manual maintenance, coordination of blacklists)
 
-### Many domains, many nodes
-TODO: This is the basis of future implementation of a distributed tor2web
-
 # Installing Tor2web
 TODO: describe how to install Tor2web
 
