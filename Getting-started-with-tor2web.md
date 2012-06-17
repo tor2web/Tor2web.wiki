@@ -30,9 +30,12 @@ Note that the built Tor client cannot be used for anything else other than Tor2w
 This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
 
 > vim /etc/apt/sources.list
-``deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+
+``
 deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
-deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main``
+deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
+``
 
 > :.,$s/<DISTRIBUTION>/oneiric
 
