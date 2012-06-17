@@ -29,11 +29,11 @@ This build procedure expect to work on an debian or ubuntu system and it's based
 > vim /etc/apt/sources.list
 
 
-deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+   deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
 
-deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+   deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
 
-deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
+   deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
 
 Apply vim regexp to substitute your distribution (in this example ubuntu oneiric):
 > :.,$s/<DISTRIBUTION>/oneiric
@@ -107,11 +107,11 @@ Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix
 
 Change:
 
-``V(Tor2webMode,                 BOOL,     "0"),``
+   ``V(Tor2webMode,                 BOOL,     "0"),``
 
 To:
 
-``V(Tor2webMode,                 BOOL,     "1"),``
+   ``V(Tor2webMode,                 BOOL,     "1"),``
 
 Now build the modified Tor
 
