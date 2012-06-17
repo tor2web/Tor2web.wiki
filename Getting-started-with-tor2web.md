@@ -30,10 +30,12 @@ This build procedure expect to work on an debian or ubuntu system and it's based
 
 
 deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+
 deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+
 deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
 
-
+Apply vim regexp to substitute your distribution (in this example ubuntu oneiric):
 > :.,$s/<DISTRIBUTION>/oneiric
 
 Now setup tor's apt source pgp keys and download tor's sources
