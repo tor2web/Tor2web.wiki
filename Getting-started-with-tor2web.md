@@ -60,9 +60,7 @@ Now we enable Tor2web mode build-time required flags:
 > vim debian/rules
 
 Change
-
         ./configure \
-
                 $(confflags) \
                 --prefix=/usr \
                 --mandir=\$${prefix}/share/man \
@@ -71,7 +69,6 @@ Change
                 --sysconfdir=/etc
 
 To
-
         ./configure \
                 $(confflags) \
                 --prefix=/usr \
