@@ -29,7 +29,7 @@ This build procedure expect to work on an debian or ubuntu system and it's based
 > vim /etc/apt/sources.list
 
 
-        deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
+        deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main
         deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
         deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
 
