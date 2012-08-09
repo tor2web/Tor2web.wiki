@@ -116,23 +116,30 @@ create a tor2web user and group on the target OS
 
 download the up-to-date tor2web software
 > cd /home/tor2web
+
 > git clone https://github.com/globaleaks/Tor2web-3.0.git
 
 install the proper tor2web init script (actually only debian/ubuntu one exists)
 > cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+
 > chmod 755 /etc/init.d/tor2web
+
 > update-rc.d tor2web defaults
 
 create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
 
 configure the tor2web options inside Tor2web/tor2web.conf
 > cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
+
 > vi Tor2web-3.0/tor2web.conf
 
 create empty access.log and debug.log files with user permissions to permit log rotation
 > touch Tor2web-3.0/logs/access.log
+
 > touch Tor2web-3.0/logs/debug.log
+
 > chown tor2web:tor2web Tor2web-3.0/logs/access.log
+
 > chown tor2web:tor2web Tor2web-3.0/logs/debug.log
 
 start tor2web
