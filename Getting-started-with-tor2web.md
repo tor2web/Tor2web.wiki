@@ -17,8 +17,24 @@ TODO (simpler situation)
 ### One domain, many nodes
 TODO (describe the DNS roundrobin and issues with manual maintenance, coordination of blacklists)
 
-# Installing Tor2web
-TODO: describe how to install Tor2web
+### Installing Tor2web
+
+create a tor2web user and group on the target OS
+> useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
+
+download the up-to-date tor2web software
+> cd /home/tor2web
+> git clone https://github.com/globaleaks/Tor2web-3.0.git
+
+install the proper tor2web init script (actually only debian/ubuntu one exists)
+> cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+> update-rc.d tor2web defaults
+
+create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
+
+configure the tor2web options inside Tor2web/tor2web.conf
+> cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
+> vi Tor2web-3.0/tor2web.conf
 
 ### Rebuild Tor (Tor2web mode &)
 In order to improve tor2web performance and fix certain specific tor2web issues it's important to rebuild tor.
