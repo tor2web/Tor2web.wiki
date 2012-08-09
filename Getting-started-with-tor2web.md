@@ -36,6 +36,14 @@ configure the tor2web options inside Tor2web/tor2web.conf
 > cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
 > vi Tor2web-3.0/tor2web.conf
 
+### Install Twisted 12
+Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
+> wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
+> tar xjvf Twisted-12.1.0.tar.bz2
+> cd Twisted-12.1.0
+> python setup.py install
+
+
 ### Rebuild Tor (Tor2web mode &)
 In order to improve tor2web performance and fix certain specific tor2web issues it's important to rebuild tor.
 Note that the built Tor client cannot be used for anything else other than Tor2web.
