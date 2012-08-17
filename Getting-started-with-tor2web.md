@@ -24,7 +24,13 @@ TODO (describe the DNS roundrobin and issues with manual maintenance, coordinati
 ### Many domain, one/many nodes
 TODO (describe the DNS roundrobin and issues with manual maintenance, coordination of blacklists)
 
-### Build Tor with Tor2web mode and and some patches
+# Operating system
+
+TODO: Notes on installation of operating systems, which packages starting from basic ubuntu installation.
+
+# Install Tor
+
+## Build Tor with Tor2web mode and and some patches
 In order to improve tor2web performance and fix certain specific tor2web issues it's important to rebuild tor.
 Note that the built Tor client cannot be used for anything else other than Tor2web.
 
@@ -109,7 +115,11 @@ Now build the modified Tor
 
 Et voilà, tor it's now ready for Tor2web.
 
-### Install Twisted 12
+# Install Tor2web
+
+To install tor2web we must before install it's own requirements.
+
+## Install Twisted 12
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
 > wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
@@ -120,19 +130,19 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
 > python setup.py install
 
-### Installing Tor2web
+## Install Tor2web
 
-create a tor2web user and group on the target OS
+* create a tor2web user and group on the target OS
 
 > useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 
-download the up-to-date tor2web software
+* download the up-to-date tor2web software
 
 > cd /home/tor2web
 
 > git clone https://github.com/globaleaks/Tor2web-3.0.git
 
-install the proper tor2web init script (actually only debian/ubuntu one exists)
+* install the proper tor2web init script (actually only debian/ubuntu one exists)
 
 > cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
 
@@ -140,18 +150,18 @@ install the proper tor2web init script (actually only debian/ubuntu one exists)
 
 > update-rc.d tor2web defaults
 
-create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
+* create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
 
 As a quick example to create self-signed ones, you can use the following commands:
 TODO: openssl command line list
 
-configure the tor2web options inside Tor2web/tor2web.conf starting from example
+* configure the tor2web options inside Tor2web/tor2web.conf starting from example
 
 > cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
 
 > vi Tor2web-3.0/tor2web.conf
 
-create empty access.log and debug.log files with user permissions to permit log rotation
+* create empty access.log and debug.log files with user permissions to permit log rotation
 
 > touch Tor2web-3.0/logs/access.log
 
@@ -161,9 +171,12 @@ create empty access.log and debug.log files with user permissions to permit log 
 
 > chown tor2web:tor2web Tor2web-3.0/logs/debug.log
 
-start tor2web
+* start tor2web
 
 > /etc/init.d/tor2web start
 
+* check that tor2web started
+
+> netstat -natp | grep -i tor2web
 
 Now that tor2web is running, please follow the configuration guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
