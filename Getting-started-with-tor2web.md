@@ -1,4 +1,3 @@
-
 # Intro
 
 This guide will provide you the basic procedure to startup
@@ -155,6 +154,9 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
 As a quick example to create self-signed ones, you can use the following commands:
 TODO: openssl command line list
+
+* Create DH seed file
+openssl dhparam -out certs/tor2web.dh 1024
 
 * configure the tor2web options inside Tor2web/tor2web.conf starting from example
 
