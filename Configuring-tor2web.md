@@ -9,13 +9,15 @@ If you run Tor2web on your own domain with your own digital certificate, adjust 
 If you run Tor2web under the Tor2web.org domain with DNS round robin, the use tor2web.org domain.
 <pre><code>
 basehost = tor2web.org
-<pre><code>
+</code></pre>
 
 ### Listening Ports/IP
 
+<pre><code>
 listen_ip = 194.150.168.70 
 listen_port_http = 80
 listen_port_https = 443
+</code></pre>
 
 ### Tor Configuration
 Tor2web must connect, to forward requests to Tor Hidden Services, to a Tor socks proxy that's usually listening on localhost in port 9050
@@ -23,7 +25,7 @@ Tor2web must connect, to forward requests to Tor Hidden Services, to a Tor socks
 <pre><code>
 sockshost = 127.0.0.1
 socksport = 9050
-<pre><code>
+</code></pre>
 
 
 # Setup Built-in SSL
@@ -50,20 +52,26 @@ The structure of the file is:
 
 # Tor2web Disclaimer Banner
 
+<pre><code>
 bannerfile = templates/header.xml
 staticmap = antanistaticmap
+</code></pre>
 
 # Logging
 
 ### Request Logging
 
+<pre><code>
 logreqs = False
 accesslogpath = logs/access.log
+</code></pre>
 
 ### Debug Logs
 
+<pre><code>
 debugmode = False
 debuglogpath = logs/debug.log
+</code></pre>
 
 # Blocking and Blocklists
 
@@ -73,11 +81,15 @@ TODO (intro on blocklist and blocklist security/hashing)
 
 ### Configuring Blocklist
 TODO (what to do and how to configure blocklist for hostname and URL, data format and comments, exception for clear-text blocklist)
+
 blocklist_hashed = lists/blocklist_hashed.txt
+</code></pre>
 
 ### Importing bulk blocklist
 
+<pre><code>
 blocklist_cleartext = lists/blocklist_cleartext.txt
+</code></pre>
 
 ### Remotely importing blocklist 
 This feature is still not implemented, please look TODO: Ticket
@@ -88,29 +100,38 @@ This feature is still not implemented, please look TODO: Ticket
 
 ### Blocking Crawler with robots
 TODO (method to block robots.txt crawler)
+<pre><code>
 blockcrawl = True
+</code></pre>
 
 ### Blocking Crawlers's User Agents
 TODO (method to block directly Crawler and/or nasty UA)
+<pre><code>
 blocked_ua = lists/blocked_ua.txt
-
-
+</code></pre>
 
 # Notification Settings
 
 ### Abuse Notification
+<pre><code>
 smtpmailto_notifications = y@lists.tor2web.org
+</code></pre>
 
 ### Exception Handling Notification
+<pre><code>
 smtpmailto_exceptions = y@lists.tor2web.org
+</code></pre>
 
 ### Email Account for Notification
+<pre><code>
+
 # Mail configuration for automatic exceptions notification and user abuse notice 
 smtpuser = x@gmail.com
 smtppass = x
 smtpmail = x@gmail.com
 smtpdomain = smtp.gmail.com
 smtpport = 587
+</code></pre>
 
 
 # Misc settings
@@ -118,4 +139,7 @@ smtpport = 587
 ### Redirect Tor users.
 Tor2web detect Tor users connecting to Tor2web and redirect them to the TorHS .onion address.
 To do so, it download from oonionoo the databases of Tor Exit Node once every X seconds, by default 10 minutes.
+
+<pre><code>
 exit_nodes_list_refresh = 600
+</code></pre>
