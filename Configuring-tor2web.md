@@ -92,11 +92,9 @@ blocklist_cleartext = lists/blocklist_cleartext.txt
 </code></pre>
 
 ### Remotely importing blocklist 
-This feature is still not implemented, please look TODO: Ticket
- (how to configure a remote URL to download blocklist)
+This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
 
-### Export Blocklist
-This feature is still not implemented, please look TODO: Ticket
+This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
 
 ### Blocking Crawler with robots
 TODO (method to block robots.txt crawler)
