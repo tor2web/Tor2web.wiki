@@ -9,20 +9,34 @@ The requirements to setup a Tor2web 3.0 node are as follow:
 * DNS Servers
 * Wildcard digital certificate
 * Debian Linux Server 
-* Public IP address with available free ports 80 and 443
+* Public IP address with available free TCP port 80 and 443
 
 
 # Architectures
 Describe different way to implement Tor2web architectures.
 
-### One domain, one node
-TODO (simpler situation)
+### One domain/certificate, one node
+This is the simpler situation and it was the very early model of Tor2web 1.0 based on Apache+Privoxy hack.
 
-### One domain, many nodes
-TODO (describe the DNS roundrobin and issues with manual maintenance, coordination of blacklists)
+It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web-3.0/issues/33 and https://github.com/globaleaks/Tor2web-3.0/issues/24 ) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
+
+### One domain/certificate, many nodes
+The first and early Tor2web architecture is distributed on the basis of DNS.
+It means that there is one domain, one wildcard digital certificates shared among trusted people.
+
+This architecture is the one used today, but it cannot have scalability for several reasons:
+- One DNS takedown would takedown the overall network
+- There is only one person managing the DNS
+- There is only one digital certificate with all the issues related to sharing private key only with trusted persons
+
+However it's the early model of tor2web and the most simple.
 
 ### Many domain, one/many nodes
-TODO (describe the DNS roundrobin and issues with manual maintenance, coordination of blacklists)
+This architectural model it's still not implemented within Tor2web software but it represent the future evolution of the system.
+
+With this architecture there are many Tor2web administrators using multiple domains, multiple servers and multiple digital certificates. 
+All the cluster of servers around a domain/certificate couple, are aware of the other clusters and distribute the load across various networks.
+This is the future of tor2web, now in research, described on https://github.com/globaleaks/Tor2web-3.0/issues/24 
 
 # Operating system
 
