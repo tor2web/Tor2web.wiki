@@ -1,4 +1,4 @@
-Welcome to the Tor2web-3.0 wiki!
+Welcome to the Tor2web 3 wiki
 
 In this wiki you will find technical description on various Tor2web features, how to set it up, configure, maintain in operations.
 
