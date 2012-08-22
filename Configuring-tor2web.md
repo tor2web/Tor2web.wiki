@@ -12,6 +12,7 @@ basehost = tor2web.org
 </code></pre>
 
 ### Listening Ports/IP
+Configure the port running Tor2web
 
 <pre><code>
 listen_ip = 194.150.168.70 
@@ -34,7 +35,7 @@ With Tor2web 3.0 Tor2web now run with SSL built-in with no need of using NGINX o
 In order to setup SSL:
 * The key file must be provided in PEM format
 * The certificate file must be provided in PEM format, including it's intermediate certificate
-* The DH seed (for PFS ciphers) must be generated and provided accordingly to the Getting Started Guide instruction
+* The DH seed (for PFS ciphers) must be generated and provided accordingly to the [Getting Started Guide instruction](https://github.com/globaleaks/Tor2web-3.0/wiki/Getting-started-with-tor2web)
 * The ciphers must be configured to work only with PFS enabled ciphers (default).
 
 <pre><code>
@@ -51,6 +52,7 @@ The structure of the file is:
 * Second the Tor2web wildcard certificate
 
 # Tor2web Disclaimer Banner
+That's the disclaimer of Tor2web advising that Tor2web is just a proxy.
 
 <pre><code>
 bannerfile = templates/header.xml
@@ -58,8 +60,11 @@ staticmap = antanistaticmap
 </code></pre>
 
 # Logging
+Logging is a sensitive issues and by default a Tor2web node running in production with no particular problem, must have any kind of logging disabled.
 
 ### Request Logging
+Request logging log all the HTTP requests in apache format. 
+To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
 
 <pre><code>
 logreqs = False
@@ -68,6 +73,10 @@ accesslogpath = logs/access.log
 
 ### Debug Logs
 
+Debug logs contain very detailed and verbose logs about Tor2web internal software execution workflow.
+
+It does not provide any kind of privacy sanitization and has to be enabled only in extreme-condition when it's not possible to debug / reproduce a problem on development system.
+
 <pre><code>
 debugmode = False
 debuglogpath = logs/debug.log
@@ -75,17 +84,34 @@ debuglogpath = logs/debug.log
 
 # Blocking and Blocklists
 
-Tor2web, in order to be kept online with reduced server takedown risks, require the setup of several blocking and filtering.
+Tor2web, in order to be kept online with reduced server takedown risks, require the setup of several blocking acting as a filter.
 
-TODO (intro on blocklist and blocklist security/hashing)
+It's important to underline that Tor2web does not censor or block a website, but just avoid exposing a specific Tor Hidden Service to the internet.
+
+Even in case of URL blocking, Tor2web invite the user to download Tor Browser Bundle and access directly to the Tor Hidden Service on .onion domain.
 
 ### Configuring Blocklist
-TODO (what to do and how to configure blocklist for hostname and URL, data format and comments, exception for clear-text blocklist)
+Blocklist are not saved locally in clear-text but with an md5 hash representation of the .onion
 
+The blocklist are saved on the file configured as follow:
+<pre><code>
 blocklist_hashed = lists/blocklist_hashed.txt
 </code></pre>
 
+The blocklist format is just an md5 of the hostname part of a Tor HS URL.
+
+For example, to add TorHS url BLAHBLAHBLAH.onion to the blocklist:
+
+  php -r 'print md5("BLAHBLAHBLAH")."\n";'
+
+  bbe61d13cf1d26b162a0b233531bf52d
+
+Then edit lists/blocklist_hashed.txt and add the string bbe61d13cf1d26b162a0b233531bf52d .
+
+
 ### Importing bulk blocklist
+
+TODO: How to use this feature?
 
 <pre><code>
 blocklist_cleartext = lists/blocklist_cleartext.txt
@@ -97,36 +123,53 @@ This feature let you import a remote blocklist, this probably due to the intenti
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
 
 ### Blocking Crawler with robots
-TODO (method to block robots.txt crawler)
+Tor2web has to make his best to block and cleanup Tor2web content away from google and search engine.
+
+The first method to block is to provide always a /robots.txt that does not allow crawling.
+
 <pre><code>
 blockcrawl = True
 </code></pre>
 
 ### Blocking Crawlers's User Agents
-TODO (method to block directly Crawler and/or nasty UA)
+The secondo method to block search engine is to blacklist specific User Agents.
+
 <pre><code>
 blocked_ua = lists/blocked_ua.txt
 </code></pre>
 
 # Notification Settings
+Tor2web maintenance require to handle abuse notification and to spot bugs and issues in the software.
+
+This is achieved trough the configuration of notifications.
 
 ### Abuse Notification
+The abuse notification are received when a user visiting a specific URL consider useful to notify to the node maintainer that there is an abuse.
+
+By default Tor2web use a private, non-archived mailing list to receive it.
+
 <pre><code>
-smtpmailto_notifications = y@lists.tor2web.org
+smtpmailto_notifications = tor2web-abuse@lists.tor2web.org
 </code></pre>
 
 ### Exception Handling Notification
+In case of non handled software exception tor2web will send alert and notifications.
+
 <pre><code>
 smtpmailto_exceptions = y@lists.tor2web.org
 </code></pre>
 
 ### Email Account for Notification
-<pre><code>
 
+Below the configuration for the email account used to send email notification.
+
+The example below use a gmail account.
+
+<pre><code>
 # Mail configuration for automatic exceptions notification and user abuse notice 
-smtpuser = x@gmail.com
-smtppass = x
-smtpmail = x@gmail.com
+smtpuser = user@gmail.com
+smtppass = password
+smtpmail = user@gmail.com
 smtpdomain = smtp.gmail.com
 smtpport = 587
 </code></pre>
