@@ -164,7 +164,7 @@ The abuse notification are received when a user visiting a specific URL consider
 By default Tor2web use a private, non-archived mailing list to receive abuses requests.
 
 <pre><code>
-smtpmailto_notifications = tor2web-abuse@lists.tor2web.org
+smtpmailto_notifications = tor2web-abuse AT lists DOT tor2web DOT org
 </code></pre>
 
 ### Exception Handling Notification
