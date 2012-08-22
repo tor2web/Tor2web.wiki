@@ -91,31 +91,46 @@ It's important to underline that Tor2web does not censor or block a website, but
 Even in case of URL blocking, Tor2web invite the user to download Tor Browser Bundle and access directly to the Tor Hidden Service on .onion domain.
 
 ### Configuring Blocklist
-Blocklist are not saved locally in clear-text but with an md5 hash representation of the .onion
+Blocklist elements are not saved locally in clear-text but as md5 hashs
 
-The blocklist are saved on the file configured as follow:
+The hashed blocklist is read from the file configured as follow:
 <pre><code>
 blocklist_hashed = lists/blocklist_hashed.txt
 </code></pre>
+he blocklist format is just an md5 of the resource.
+Actually Tor2web permits to filter out:
+* entire HS, i.e BLABLABLA.onion
+* a specific HS page, i.e. BLABLABLA.onion/path/index.hml
 
-The blocklist format is just an md5 of the hostname part of a Tor HS URL.
+For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blocklist:
 
-For example, to add TorHS url BLAHBLAHBLAH.onion to the blocklist:
+  echo -e "BLAHBLAHBLAH.onion\c" | md5sum
 
-  php -r 'print md5("BLAHBLAHBLAH")."\n";'
+  a81be903ead77f44a8813c8718154570
 
-  bbe61d13cf1d26b162a0b233531bf52d
+Then edit lists/blocklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
 
-Then edit lists/blocklist_hashed.txt and add the string bbe61d13cf1d26b162a0b233531bf52d .
+For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blocklist:
 
+  echo -e "BLAHBLAHBLAH.onion/path/index.html\c" | md5sum
+
+  3c6de996ed61f5cd69c86deab89e3eef
+
+Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
 ### Importing bulk blocklist
+Actually Tor2web permits also to import a cleatext blocklist.
 
-TODO: How to use this feature?
-
+The cleartext blocklist is read from the file configured as follow:
 <pre><code>
 blocklist_cleartext = lists/blocklist_cleartext.txt
 </code></pre>
+
+When runned Tor2web looks at that file, imports all the urls it found, calculates the hash, makes a merge with the hashed list, and than flushs the cleartext list for security reasons.
+
+The urls inside list/blocklist_cleartex.txt may have the following formats:
+* BLABLABLA.onion
+* BLABLABLA.onion/path/index.hml
 
 ### Remotely importing blocklist 
 This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
