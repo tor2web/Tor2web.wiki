@@ -161,10 +161,10 @@ This is achieved trough the configuration of notifications.
 ### Abuse Notification
 The abuse notification are received when a user visiting a specific URL consider useful to notify to the node maintainer that there is an abuse.
 
-By default Tor2web use a private, non-archived mailing list to receive it.
+By default Tor2web use a private, non-archived mailing list to receive abuses requests.
 
 <pre><code>
-smtpmailto_notifications = your email for abuse handling
+smtpmailto_notifications = tor2web-abuse@lists.tor2web.org
 </code></pre>
 
 ### Exception Handling Notification
