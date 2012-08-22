@@ -104,7 +104,9 @@ Now apply patch for fixing the issues described on https://github.com/globaleaks
 
 <pre><code>
 wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/f6d3dc3d9e0e70f2c553ce254b49630bd98910e9?hp=ca525db02dbb026bda4305881476dada754c3ca3'
-'patch -p1 < patch_hs.patch'
+
+ "patch -p1 < patch_hs.patch"
+
 </code></pre>
 
 Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix test.c error):
