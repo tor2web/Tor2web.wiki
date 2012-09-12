@@ -8,4 +8,4 @@ In this wiki you will find technical description on various Tor2web features, ho
 
 * [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node
 
-* [[Development of Tor2web software]] - How to develop and further improve Tor2web
+* [[Getting standard with Development of Tor2web]] - How to develop and further improve Tor2web
