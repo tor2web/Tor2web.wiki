@@ -24,3 +24,4 @@ A developer approaching in Tor2Web-3.0, need to be skilled in Python 2.7, having
 * [[Code Structure]] is the page containing all the python files of the project, and explain their general function.
 * [[Code styling guidelines]]: how to write python code aligned with our standards
 * [[Setting up development environment]]: short explanation of the prerequisite, how setup a test proxy
+* [[Technology selection]]: description, motivation and documentation behind the framework, languages and third party software used by Tor2Web.
