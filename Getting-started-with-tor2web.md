@@ -52,13 +52,13 @@ This build procedure expect to work on an debian or ubuntu system and it's based
 
 <pre><code>
 vim /etc/apt/sources.list
-        deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main
-        deb-src http://deb.torproject.org/torproject.org <DISTRIBUTION> main
-        deb-src http://deb.torproject.org/torproject.org experimental-<DISTRIBUTION> main
+        deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
+        deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
+        deb-src http://deb.torproject.org/torproject.org experimental-+DISTRIBUTION+ main
 </code></pre>
 
 Apply vim regexp to substitute your distribution (in this example ubuntu precise):
-> :%s/\<DISTRIBUTION\>/precise/g  
+> :%s/\+DISTRIBUTION+/precise/g  
 
 Now setup tor's apt source pgp keys and download tor's sources
 
