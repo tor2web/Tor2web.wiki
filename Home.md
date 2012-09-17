@@ -1,4 +1,3 @@
-http://tor2web.org/
 
 # Tor2Web 3.0 Documentation
 
