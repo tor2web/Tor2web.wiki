@@ -20,7 +20,7 @@ A Tor2web adopters need a Linux server.
 
 A Tor Hidden Service owner exposing it's website over TorHS.
 
-* [[Blocking_Access_from_tor2web]]: How to block access from user coming from Tor2web
+* [[Blocking Access from tor2web]]: How to block access from user coming from Tor2web
 
 ### Code organization - developer section
 
