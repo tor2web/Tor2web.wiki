@@ -1,4 +1,3 @@
-
 # Tor2Web 3.0 Documentation
 
 ### Introduction
@@ -16,6 +15,12 @@ A Tor2web adopters need a Linux server.
 * [[Configuring Tor2web]]_: How to configure a Tor2web node
 * [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node
 * [[Getting standard with Development of Tor2web]] - How to develop and further improve Tor2web
+
+### Tor2web - Tor HS owner section
+
+A Tor Hidden Service owner exposing it's website over TorHS.
+
+* [[Blocking_Access_from_tor2web]]: How to block access from user coming from Tor2web
 
 ### Code organization - developer section
 
