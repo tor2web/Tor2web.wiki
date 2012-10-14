@@ -40,7 +40,16 @@ This is the future of tor2web, now in research, described on https://github.com/
 
 # Operating system
 
-TODO: Notes on installation of operating systems, which packages starting from basic ubuntu installation.
+TODO: Notes on installation of operating systems, which packages starting from basic ubuntu/debian installation.
+
+
+# Install Preliminary Utilities
+<pre><code>
+mkdir ~/tor2web-buildenv
+cd ~/tor2web-buildenv
+
+apt-get update && apt-get upgrade
+apt-get install vim git python-dev python-setuptools
 
 # Install Tor
 
@@ -63,13 +72,14 @@ Apply vim regexp to substitute your distribution (in this example ubuntu precise
 Now setup tor's apt source pgp keys and download tor's sources
 
 <pre><code>
+mkdir ~/tor2web-buildenv/debian-packages
+cd ~/tor2web-buildenv/debian-packages
 gpg --keyserver keys.gnupg.net --recv 886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
 apt-get install deb.torproject.org-keyring
 apt-get update
 apt-get install build-essential fakeroot devscripts
 apt-get build-dep tor
-mkdir ~/debian-packages; cd ~/debian-packages
 apt-get source tor
 cd tor-*
 </code></pre>
@@ -81,24 +91,26 @@ vim debian/rules
 
 Change
 
-        ./configure \
-                $(confflags) \
-                --prefix=/usr \
-                --mandir=\$${prefix}/share/man \
-                --infodir=\$${prefix}/share/info \
-                --localstatedir=/var \
-                --sysconfdir=/etc
+    ./configure \
+            $(confflags) \
+            --prefix=/usr \
+            --mandir=\$${prefix}/share/man \
+            --infodir=\$${prefix}/share/info \
+            --localstatedir=/var \
+            --sysconfdir=/etc \
+            --disable-silent-rules
 
 To
 
-        ./configure \
-                $(confflags) \
-                --prefix=/usr \
-                --mandir=\$${prefix}/share/man \
-                --infodir=\$${prefix}/share/info \
-                --localstatedir=/var \
-                --sysconfdir=/etc \
-                --enable-tor2web-mode
+    ./configure \
+            $(confflags) \
+            --prefix=/usr \
+            --mandir=\$${prefix}/share/man \
+            --infodir=\$${prefix}/share/info \
+            --localstatedir=/var \
+            --sysconfdir=/etc \
+            --disable-silent-rules \
+            --enable-tor2web-mode
 
 Now apply patch for fixing the issues described on https://github.com/globaleaks/Tor2web-3.0/issues/31
 
@@ -137,9 +149,11 @@ To install tor2web we must before install it's own requirements.
 ## Install Twisted 12
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 <pre><code>
+cd ~/tor2web-buildenv
 wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
 tar xjvf Twisted-12.1.0.tar.bz2
 cd Twisted-12.1.0
+easy_install zope.interface PyOpenSSL
 python setup.py install
 </code></pre>
 
@@ -154,6 +168,12 @@ useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 <pre><code>
 cd /home/tor2web
 git clone https://github.com/globaleaks/Tor2web-3.0.git
+useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
+cd /home/tor2web/
+git clone https://github.com/globaleaks/Tor2web-3.0.git
+cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+chmod 755 /etc/init.d/tor2web
+update-rc.d tor2web defaults
 </code></pre>
 
 * install the proper tor2web init script (actually only debian/ubuntu one exists)
@@ -183,10 +203,8 @@ vi Tor2web-3.0/tor2web.conf
 
 * create empty access.log and debug.log files with user permissions to permit log rotation
 <pre><code>
-touch Tor2web-3.0/logs/access.log
-touch Tor2web-3.0/logs/debug.log
-chown tor2web:tor2web Tor2web-3.0/logs/access.log
-chown tor2web:tor2web Tor2web-3.0/logs/debug.log
+touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
+chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
 </code></pre>
 
 * start tor2web
@@ -196,7 +214,8 @@ chown tor2web:tor2web Tor2web-3.0/logs/debug.log
 
 * check that tor2web started
 <pre><code>
-netstat -natp | grep -i tor2web
+/etc/init.d/tor2web status
+netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
 </code></pre>
 
 Now that tor2web is running, please follow the configuration guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
