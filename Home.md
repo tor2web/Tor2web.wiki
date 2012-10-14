@@ -12,7 +12,7 @@ Take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.o
 A Tor2web adopters need a Linux server.
 
 * [[Getting started with Tor2web]]: How to install a Tor2web node
-* [[Configuring Tor2web]]_: How to configure a Tor2web node
+* [[Configuring Tor2web]]: How to configure a Tor2web node
 * [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node
 * [[Getting standard with Development of Tor2web]] - How to develop and further improve Tor2web
 
