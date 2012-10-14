@@ -29,14 +29,14 @@ This architecture is the one used today, but it cannot have scalability for seve
 - There is only one person managing the DNS
 - There is only one digital certificate with all the issues related to sharing private key only with trusted persons
 
-However it's the early model of tor2web and the most simple.
+However it's the early model of Tor2web and the most simple.
 
 ### Many domain, one/many nodes
 This architectural model it's still not implemented within Tor2web software but it represent the future evolution of the system.
 
 With this architecture there are many Tor2web administrators using multiple domains, multiple servers and multiple digital certificates. 
 All the cluster of servers around a domain/certificate couple, are aware of the other clusters and distribute the load across various networks.
-This is the future of tor2web, now in research, described on https://github.com/globaleaks/Tor2web-3.0/issues/24 
+This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web-3.0/issues/24 
 
 # Operating system
 
@@ -54,7 +54,7 @@ apt-get install vim git python-dev python-setuptools
 # Install Tor
 
 ## Build Tor with Tor2web mode and and some patches
-In order to improve tor2web performance and fix certain specific tor2web issues it's important to rebuild tor.
+In order to improve Tor2web performance and fix certain specific Tor2web issues it's important to rebuild tor.
 Note that the built Tor client cannot be used for anything else other than Tor2web.
 
 This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
@@ -144,7 +144,7 @@ Et voilà, tor it's now ready for Tor2web.
 
 # Install Tor2web
 
-To install tor2web we must before install it's own requirements.
+To install Tor2web we must before install it's own requirements.
 
 ## Install Twisted 12
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
