@@ -72,7 +72,7 @@ Now we enable Tor2web mode build-time required flags:
 <pre><code>
 vim debian/rules
 </code></pre>
-Change
+Change:
 <pre><code>
     ./configure \
             $(confflags) \
@@ -83,7 +83,7 @@ Change
             --sysconfdir=/etc \
             --disable-silent-rules
 </code></pre>
-To
+To:
 <pre><code>
     ./configure \
             $(confflags) \
