@@ -7,7 +7,7 @@ This file specify what's the content of directories and files present in Tor2Web
 * fileList.py: contains the definition for classes useful to parse and update list files
 * LICENSE: GNU Affero General Public License 3
 * README.md: general project entry point
-* run.py: tarting point of Tor2web code
+* run.py: dtarting point of Tor2web code
 * socksclient.py: socksv5 library
 * storage.py: contains a Storage (Dictionary Like) class definition
 * templating.py: contains a Templating class used for HTML rendering
