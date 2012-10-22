@@ -2,16 +2,17 @@ This file specify what's the content of directories and files present in Tor2Web
 
 ### Tor2Web-3.0/
 
-* config.py
+* config.py: config 
 * Feature.md
-* README.md
-* run.py
-* socksclient.py
-* storage.py
-* templating.py
-* tor2web.conf.example
-* tor2web.py
-* torExitNodes.py
+* fileList.py: contains the definition for classes useful to parse and update list files
+* LICENSE: GNU Affero General Public License 3
+* README.md: general project entry point
+* run.py: tarting point of Tor2web code
+* socksclient.py: socksv5 library
+* storage.py: contains a Storage (Dictionary Like) class definition
+* templating.py: contains a Templating class used for HTML rendering
+* tor2web.conf.example: contains a Tor2web configuratiuon example
+* tor2web.py: contains the Tor2web core
 
 ### Tor2Web-3.0/certs
 
