@@ -11,10 +11,9 @@ Take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.o
 
 A Tor2web adopters need a Linux server.
 
-* [[Getting started with Tor2web]]: How to install a Tor2web node
-* [[Configuring Tor2web]]: How to configure a Tor2web node
-* [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node
-* [[Getting standard with Development of Tor2web]] - How to develop and further improve Tor2web
+* [[Getting started with Tor2web]]: How to install a Tor2web node;
+* [[Configuring Tor2web]]: How to configure a Tor2web node;
+* [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node.
 
 ### Tor2web - Tor HS owner section
 
@@ -26,7 +25,7 @@ A Tor Hidden Service owner exposing it's website over TorHS.
 
 A developer approaching in Tor2Web-3.0, need to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
 
-* [[Code Structure]] is the page containing all the python files of the project, and explain their general function.
-* [[Code styling guidelines]]: how to write python code aligned with our standards
-* [[Setting up development environment]]: short explanation of the prerequisite, how setup a test proxy
+* [[Code Structure]] is the page containing all the python files of the project, and explain their general function;
+* [[Code styling guidelines]]: how to write python code aligned with our standards;
+* [[Setting up development environment]]: short explanation of the prerequisite, how setup a test proxy;
 * [[Technology selection]]: description, motivation and documentation behind the framework, languages and third party software used by Tor2Web.
