@@ -3,7 +3,7 @@
 This section talk about the maintenance of a Tor2web node.
 
 # Mitigating Takedown (Abuse request handling)
-Keeping a tor2web node running means taking care of handling abuses requests that can come for each node.
+Keeping a Tor2web node running means taking care of handling abuses requests that can come for each node.
 
 Please consider that your ISP may not like that you run a Tor2web node, that will consider it as an Open Proxy, and so will likely disconnect you.
 
