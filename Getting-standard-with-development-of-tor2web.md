@@ -1,1 +1,0 @@
-TODO: Implement documentation as per ticket https://github.com/globaleaks/Tor2web-3.0/issues/59
