@@ -27,8 +27,8 @@ As examples its contains the following The following files:
 ### Tor2Web-3.0/contrib
 In this directory stay the additional files and scripts useful to run a Tor2web node
 
-## Tor2Web-3.0/contrib/debian
-## Tor2Web-3.0/contrib/monit
+#### Tor2Web-3.0/contrib/debian
+#### Tor2Web-3.0/contrib/monit
 
 ### Tor2Web-3.0/lists
 In this directory stay some files used by Tor2web to configure blocklist
