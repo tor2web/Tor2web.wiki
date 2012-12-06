@@ -45,35 +45,35 @@ In order to improve Tor2web performance and fix certain specific Tor2web issues 
 Note that the built Tor client cannot be used for anything else other than Tor2web.
 
 This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
-<pre><code>
-vim /etc/apt/sources.list
-        deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
-        deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
-        deb-src http://deb.torproject.org/torproject.org experimental-+DISTRIBUTION+ main
-</code></pre>
+
+    vim /etc/apt/sources.list
+    deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
+    deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
+    deb-src http://deb.torproject.org/torproject.org experimental-+DISTRIBUTION+ main
+
 Apply vim regexp to substitute your distribution (in this example ubuntu precise):
-<pre><code>
-:%s/\+DISTRIBUTION+/precise/g  
-</code></pre>
+
+    :%s/\+DISTRIBUTION+/precise/g  
+
 Now setup tor's apt source pgp keys and download tor's sources
-<pre><code>
-mkdir ~/tor2web-buildenv/debian-packages
-cd ~/tor2web-buildenv/debian-packages
-gpg --keyserver keys.gnupg.net --recv 886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-apt-get install deb.torproject.org-keyring
-apt-get update
-apt-get install build-essential fakeroot devscripts
-apt-get build-dep tor
-apt-get source tor
-cd tor-*
-</code></pre>
+
+    mkdir ~/tor2web-buildenv/debian-packages
+    cd ~/tor2web-buildenv/debian-packages
+    gpg --keyserver keys.gnupg.net --recv 886DDD89
+    gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+    apt-get install deb.torproject.org-keyring
+    apt-get update
+    apt-get install build-essential fakeroot devscripts
+    apt-get build-dep tor
+    apt-get source tor
+    cd tor-*
+
 Now we enable Tor2web mode build-time required flags:
-<pre><code>
-vim debian/rules
-</code></pre>
+
+    vim debian/rules
+
 Change:
-<pre><code>
+
     ./configure \
             $(confflags) \
             --prefix=/usr \
@@ -82,9 +82,9 @@ Change:
             --localstatedir=/var \
             --sysconfdir=/etc \
             --disable-silent-rules
-</code></pre>
+
 To:
-<pre><code>
+
     ./configure \
             $(confflags) \
             --prefix=/usr \
@@ -94,91 +94,93 @@ To:
             --sysconfdir=/etc \
             --disable-silent-rules \
             --enable-tor2web-mode
-</code></pre>
+
 Now apply patch for fixing the issues described on https://github.com/globaleaks/Tor2web-3.0/issues/31
-<pre><code>
-wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/f6d3dc3d9e0e70f2c553ce254b49630bd98910e9?hp=ca525db02dbb026bda4305881476dada754c3ca3'
+
+    wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/f6d3dc3d9e0e70f2c553ce254b49630bd98910e9?hp=ca525db02dbb026bda4305881476dada754c3ca3'
 > patch -p1 < patch_hs.patch
-</code></pre>
+
 Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix test.c error):
-<pre><code>
-vim src/or/config.c
-</code></pre>
+
+    vim src/or/config.c
+
 Change:
-<pre><code>
+
    ``V(Tor2webMode,                 BOOL,     "0"),``
-</code></pre>
+
 To:
-<pre><code>
+
    ``V(Tor2webMode,                 BOOL,     "1"),``
-</code></pre>
+
 Now build the modified Tor
-<pre><code>
-debuild -rfakeroot -uc -us
-cd ..
-sudo dpkg -i tor_*.deb
-</code></pre>
+
+    debuild -rfakeroot -uc -us
+    cd ..
+    sudo dpkg -i tor_*.deb
+
 Et voilà, tor it's now ready for Tor2web.
+
 # Install Tor2web
 To install Tor2web we must before install it's own requirements.
+
 ## Install Twisted 12
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
-<pre><code>
-cd ~/tor2web-buildenv
-wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
-tar xjvf Twisted-12.1.0.tar.bz2
-cd Twisted-12.1.0
-easy_install zope.interface PyOpenSSL
-python setup.py install
-</code></pre>
+
+    cd ~/tor2web-buildenv
+    wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
+    tar xjvf Twisted-12.1.0.tar.bz2
+    cd Twisted-12.1.0
+    easy_install zope.interface PyOpenSSL
+    python setup.py install
+
 ## Install Tor2web
 * create a tor2web user and group on the target OS
-<pre><code>
-useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
-</code></pre>
+
+    useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
+
 * download the up-to-date tor2web software
-<pre><code>
-cd /home/tor2web
-git clone https://github.com/globaleaks/Tor2web-3.0.git
-useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
-cd /home/tor2web/
-git clone https://github.com/globaleaks/Tor2web-3.0.git
-cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
-chmod 755 /etc/init.d/tor2web
-update-rc.d tor2web defaults
-</code></pre>
+
+    cd /home/tor2web
+    git clone https://github.com/globaleaks/Tor2web-3.0.git
+    useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
+    cd /home/tor2web/
+    git clone https://github.com/globaleaks/Tor2web-3.0.git
+    cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+    chmod 755 /etc/init.d/tor2web
+    update-rc.d tor2web defaults
+
 * install the proper tor2web init script (actually only debian/ubuntu one exists)
-<pre><code>
-cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
-chmod 755 /etc/init.d/tor2web
-update-rc.d tor2web defaults
-</code></pre>
+
+    cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+    chmod 755 /etc/init.d/tor2web
+    update-rc.d tor2web defaults
+
 * create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
 As a quick example to create self-signed ones, you can use the following commands:
-<pre><code>
-TODO: openssl command line list
-</code></pre>
+
+    TODO: openssl command line list
+
 * create DH seed file (required for PFS enabled DHE SSL ciphers)
-<pre><code>
-openssl dhparam -out certs/tor2web.dh 1024
-</code></pre>
+
+    openssl dhparam -out certs/tor2web.dh 1024
+
 * configure the tor2web options inside Tor2web/tor2web.conf starting from example
-<pre><code>
-cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
-vi Tor2web-3.0/tor2web.conf
-</code></pre>
+
+    cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
+    vi Tor2web-3.0/tor2web.conf
+
 * create empty access.log and debug.log files with user permissions to permit log rotation
-<pre><code>
-touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
-chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
-</code></pre>
+
+    touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
+    chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
+
 * start tor2web
-<pre><code>
-/etc/init.d/tor2web start
-</code></pre>
+
+    /etc/init.d/tor2web start
+
 * check that tor2web started
-<pre><code>
-/etc/init.d/tor2web status
-netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
-</code></pre>
+
+    /etc/init.d/tor2web status
+    netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
+
 Now that tor2web is running, please follow the configuration guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
