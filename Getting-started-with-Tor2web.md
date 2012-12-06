@@ -1,5 +1,6 @@
 # Intro
 This guide will provide you the basic procedure to startup
+
 # Requirements
 The requirements to setup a Tor2web 3.0 node are as follow:
 * A Domain Name (you can use your own)
@@ -7,12 +8,15 @@ The requirements to setup a Tor2web 3.0 node are as follow:
 * Wildcard digital certificate
 * Debian Linux Server 
 * Public IP address with available free TCP port 80 and 443
+
 # Architectures
 Describe different way to implement Tor2web architectures.
+
 ### One domain/certificate, one node
 This is the simpler situation and it was the very early model of Tor2web 1.0 based on Apache+Privoxy hack.
 
 It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web-3.0/issues/33 and https://github.com/globaleaks/Tor2web-3.0/issues/24 ) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
+
 ### One domain/certificate, many nodes
 The first and early Tor2web architecture is distributed on the basis of DNS.
 It means that there is one domain, one wildcard digital certificates shared among trusted people.
@@ -23,6 +27,7 @@ This architecture is the one used today, but it cannot have scalability for seve
 * There is only one digital certificate with all the issues related to sharing private key only with trusted persons
 
 However it's the early model of Tor2web and the most simple.
+
 ### Many domain, one/many nodes
 This architectural model it's still not implemented within Tor2web software but it represent the future evolution of the system.
 
@@ -31,16 +36,21 @@ All the cluster of servers around a domain/certificate couple, are aware of the 
 This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web-3.0/issues/24 
 
 # Operating system
-**TODO**: Notes on installation of operating systems, which packages starting from basic ubuntu/debian installation.
-# Install Preliminary Utilities
-<pre><code>
-mkdir ~/tor2web-buildenv
-cd ~/tor2web-buildenv
 
-apt-get update && apt-get upgrade
-apt-get install vim git python-dev python-setuptools
+**TODO**: Notes on installation of operating systems, which packages starting from basic ubuntu/debian installation.
+
+# Install Preliminary Utilities
+
+    mkdir ~/tor2web-buildenv
+    cd ~/tor2web-buildenv
+
+    apt-get update && apt-get upgrade
+    apt-get install vim git python-dev python-setuptools
+
 # Install Tor
+
 ## Build Tor with Tor2web mode and and some patches
+
 In order to improve Tor2web performance and fix certain specific Tor2web issues it's important to rebuild tor.
 Note that the built Tor client cannot be used for anything else other than Tor2web.
 
@@ -106,11 +116,11 @@ Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix
 
 Change:
 
-   ``V(Tor2webMode,                 BOOL,     "0"),``
+    V(Tor2webMode,                 BOOL,     "0"),
 
 To:
 
-   ``V(Tor2webMode,                 BOOL,     "1"),``
+   V(Tor2webMode,                 BOOL,     "1"),
 
 Now build the modified Tor
 
