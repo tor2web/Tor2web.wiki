@@ -23,7 +23,7 @@ A Tor Hidden Service owner exposing it's website over TorHS.
 
 ### Code organization - developer section
 
-A developer approaching in Tor2web-3.0, need to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
+A developer approaching in Tor2web-3.0, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
 
 * [[Code Structure]] is the page containing all the python files of the project, and explain their general function;
 * [[Code styling guidelines]]: how to write python code aligned with our standards;
