@@ -51,14 +51,6 @@ The structure of the file is:
 * First the Intermediate Certificate
 * Second the Tor2web wildcard certificate
 
-# Tor2web Disclaimer Banner
-That's the disclaimer of Tor2web advising that Tor2web is just a proxy.
-
-<pre><code>
-bannerfile = templates/header.xml
-staticmap = antanistaticmap
-</code></pre>
-
 # Logging
 Logging is a sensitive issues and by default a Tor2web node running in production with no particular problem, must have any kind of logging disabled.
 
