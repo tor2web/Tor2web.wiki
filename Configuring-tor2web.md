@@ -197,3 +197,11 @@ To do so, it download from oonionoo the databases of Tor Exit Node once every X 
 <pre><code>
 exit_nodes_list_refresh = 600
 </code></pre>
+
+### Tor2web Mirrors
+By default Tor2web show alternative domains and links in the banner included in proxified pages.
+The list of alternative domains to show if configurable.
+
+<pre><code>
+mirror = [tor2web.fi, tor2web.blutmagie.de]
+</code></pre>
