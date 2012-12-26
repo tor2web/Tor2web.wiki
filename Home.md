@@ -7,7 +7,7 @@ Tor2web is part of a larger project ([GlobaLeaks documentation](https://github.c
 Tor2web is a web proxy software that let you access from the internet Tor Hidden Services under the domain *.tor2web.org (or other you make configure) rather than by using .onion, reachable only from within Tor Darknet.
 Take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.org) for more general information, here follow the technical documentation.
 
-### Tor2web - adopters section
+### Tor2web - adopter section
 
 Tor2web adopters need a Linux server.
 
