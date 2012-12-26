@@ -65,7 +65,7 @@ Apply vim regexp to substitute your distribution (in this example ubuntu precise
 
     :%s/\+DISTRIBUTION+/precise/g  
 
-Now setup tor's apt source pgp keys and download tor's sources
+Now setup tor's apt source pgp keys and download tor's sources:
 
     mkdir ~/tor2web-buildenv/debian-packages
     cd ~/tor2web-buildenv/debian-packages
@@ -122,7 +122,7 @@ To:
 
    V(Tor2webMode,                 BOOL,     "1"),
 
-Now build the modified Tor
+Now build the modified Tor:
 
     debuild -rfakeroot -uc -us
     cd ..
@@ -144,11 +144,11 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     python setup.py install
 
 ## Install Tor2web
-Create a tor2web user and group on the target OS
+Create a tor2web user and group on the target OS:
 
     useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 
-Download the up-to-date tor2web software
+Download the up-to-date tor2web software:
 
     cd /home/tor2web
     git clone https://github.com/globaleaks/Tor2web-3.0.git
@@ -159,7 +159,7 @@ Download the up-to-date tor2web software
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-Install the proper tor2web init script (actually only debian/ubuntu one exists)
+Install the proper tor2web init script (actually only debian/ubuntu one exists):
 
     cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
     chmod 755 /etc/init.d/tor2web
