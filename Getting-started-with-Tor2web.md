@@ -144,11 +144,11 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     python setup.py install
 
 ## Install Tor2web
-create a tor2web user and group on the target OS
+Create a tor2web user and group on the target OS
 
     useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 
-download the up-to-date tor2web software
+Download the up-to-date tor2web software
 
     cd /home/tor2web
     git clone https://github.com/globaleaks/Tor2web-3.0.git
@@ -159,13 +159,13 @@ download the up-to-date tor2web software
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-install the proper tor2web init script (actually only debian/ubuntu one exists)
+Install the proper tor2web init script (actually only debian/ubuntu one exists)
 
     cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
+Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
 As a quick example to create self-signed ones, you can use the following commands:
 
     TODO: openssl command line list
