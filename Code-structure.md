@@ -30,7 +30,10 @@ As examples its contains the following The following files:
 In this directory stay the additional files and scripts useful to run a Tor2web node
 
 #### Tor2Web-3.0/contrib/debian
+* tor2web.init, debian init script
 #### Tor2Web-3.0/contrib/monit
+* tor, monit script for Tor
+* tor2web monit script for Tor2web
 
 ### Tor2Web-3.0/lists
 In this directory stay some files used by Tor2web to configure blocklist
@@ -41,7 +44,6 @@ In this directory stay some files used by Tor2web to configure blocklist
 * exitnodelist.txt, list of tor exit nodes (created and updated by tor2web automagically)
 
 ### Tor2Web-3.0/static
-
 * index.html
 * tor2web.(css|js)
 * tor2web[-small,-big].png: logos of tor2web in different size, 
