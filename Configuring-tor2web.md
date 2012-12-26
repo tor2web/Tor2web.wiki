@@ -1,7 +1,13 @@
 # Intro
 This guide provide a complete overview of all the Tor2web configuration features, how to properly configure it, what to pay attention to
 
-# Base Configuration
+# Base Configurationan
+
+### Node Name
+This is the node identifiactor used when t2w need to send feed/debug/abuse notices to node administrators.
+<pre><code>
+nodename = [UNIQUE_IDENTIFIER]
+</code></pre>
 
 ### Base Host
 This is the base hostname for the current tor2web node.
@@ -15,7 +21,8 @@ basehost = tor2web.org
 Configure the port running Tor2web
 
 <pre><code>
-listen_ip = 194.150.168.70 
+listen_ipv4 = [LISTENING_IPV4_ADDRESS]
+listen_ipv6 = [LISTENING_IPV6_ADDRESS]
 listen_port_http = 80
 listen_port_https = 443
 </code></pre>
@@ -27,7 +34,6 @@ Tor2web must connect, to forward requests to Tor Hidden Services, to a Tor socks
 sockshost = 127.0.0.1
 socksport = 9050
 </code></pre>
-
 
 # Setup Built-in SSL
 With Tor2web 3.0 Tor2web now run with SSL built-in with no need of using NGINX or Apache like in previous versions of the software.
@@ -70,12 +76,12 @@ Debug logs contain very detailed and verbose logs about Tor2web internal softwar
 It does not provide any kind of privacy sanitization and has to be enabled only in extreme-condition when it's not possible to debug / reproduce a problem on development system.
 
 <pre><code>
+debugtostdout = False
 debugmode = False
 debuglogpath = logs/debug.log
 </code></pre>
 
 # Blocking and Blocklists
-
 Tor2web, in order to be kept online with reduced server takedown risks, require the setup of several blocking acting as a filter.
 
 It's important to underline that Tor2web does not censor or block a website, but just avoid exposing a specific Tor Hidden Service to the internet.
