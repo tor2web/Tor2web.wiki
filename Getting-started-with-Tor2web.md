@@ -144,11 +144,11 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     python setup.py install
 
 ## Install Tor2web
-* create a tor2web user and group on the target OS
+create a tor2web user and group on the target OS
 
     useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 
-* download the up-to-date tor2web software
+download the up-to-date tor2web software
 
     cd /home/tor2web
     git clone https://github.com/globaleaks/Tor2web-3.0.git
@@ -159,36 +159,36 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-* install the proper tor2web init script (actually only debian/ubuntu one exists)
+install the proper tor2web init script (actually only debian/ubuntu one exists)
 
     cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-* create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
+create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
 As a quick example to create self-signed ones, you can use the following commands:
 
     TODO: openssl command line list
 
-* create DH seed file (required for PFS enabled DHE SSL ciphers)
+Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
     openssl dhparam -out certs/tor2web.dh 1024
 
-* configure the tor2web options inside Tor2web/tor2web.conf starting from example
+Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from example:
 
     cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
     vi Tor2web-3.0/tor2web.conf
 
-* create empty access.log and debug.log files with user permissions to permit log rotation
+Create empty access.log and debug.log files with user permissions to permit log rotation:
 
     touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
     chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
 
-* start tor2web
+Start tor2web:
 
     /etc/init.d/tor2web start
 
-* check that tor2web started
+Check that tor2web started:
 
     /etc/init.d/tor2web status
     netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
