@@ -51,7 +51,7 @@ In this directory stay some files used by Tor2web to configure blocklist
 ### Tor2Web-3.0/templates
 In this directory stay some templating files used by Tor2web
 
-banner.tpl
+* banner.tpl
 * error_generic.tpl
 * error_hs_specific_page_blocked.tpl
 * error_sock_generic.tpl
