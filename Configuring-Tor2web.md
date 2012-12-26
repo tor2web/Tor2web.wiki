@@ -17,7 +17,7 @@ If you run Tor2web under the Tor2web.org domain with DNS round robin, the use to
 basehost = tor2web.org
 </code></pre>
 
-### Listening Ports/IP
+### Listening IPs and Ports 
 Configure the port running Tor2web
 
 <pre><code>
