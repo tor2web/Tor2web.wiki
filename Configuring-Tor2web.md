@@ -203,5 +203,5 @@ By default Tor2web show alternative domains and links in the banner included in 
 The list of alternative domains to show if configurable.
 
 <pre><code>
-mirror = [tor2web.fi, tor2web.blutmagie.de]
+mirror = [tor2web.fi, tor2web.blutmagie.de, onion.sh]
 </code></pre>
