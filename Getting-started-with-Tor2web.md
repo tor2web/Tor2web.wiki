@@ -133,31 +133,23 @@ Et voilà, tor it's now ready for Tor2web.
 # Install Tor2web
 To install Tor2web we must before install it's own requirements.
 
-## Install Twisted 12
-Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
-
-    cd ~/tor2web-buildenv
-    wget http://twistedmatrix.com/Releases/Twisted/12.1/Twisted-12.1.0.tar.bz2
-    tar xjvf Twisted-12.1.0.tar.bz2
-    cd Twisted-12.1.0
-    easy_install zope.interface PyOpenSSL
-    python setup.py install
-
 ## Install Tor2web
 Create a tor2web user and group on the target OS:
 
     useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
 
-Download the up-to-date tor2web software:
+Download the up-to-date Tor2web software:
 
     cd /home/tor2web
     git clone https://github.com/globaleaks/Tor2web-3.0.git
-    useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
-    cd /home/tor2web/
-    git clone https://github.com/globaleaks/Tor2web-3.0.git
-    cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
-    chmod 755 /etc/init.d/tor2web
-    update-rc.d tor2web defaults
+
+## Install Tor2Web Requirements
+Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
+
+    $ virtualenv -p python2.7 Tor2web-3.0/t2wenv
+    $ source Tor2web-3.0/t2wenv/bin/activate
+    (glenv)$ pip install -r requirements.txt
+    $ export PYTHONPATH=`pwd`
 
 Install the proper tor2web init script (actually only debian/ubuntu one exists):
 
@@ -184,7 +176,7 @@ Create empty access.log and debug.log files with user permissions to permit log 
     touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
     chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
 
-Start tor2web:
+Start Tor2web:
 
     /etc/init.d/tor2web start
 
