@@ -45,7 +45,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
     cd ~/tor2web-buildenv
 
     apt-get update && apt-get upgrade
-    apt-get install vim git python-dev python-setuptools
+    apt-get install vim git python-dev python-pip
 
 # Install Tor
 
