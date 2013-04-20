@@ -71,6 +71,7 @@ Now setup tor's apt source pgp keys and download tor's sources:
     cd ~/tor2web-buildenv/debian-packages
     gpg --keyserver keys.gnupg.net --recv 886DDD89
     gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+    apt-get update
     apt-get install deb.torproject.org-keyring
     apt-get update
     apt-get install build-essential fakeroot devscripts
@@ -148,7 +149,7 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
     $ virtualenv -p python2.7 t2wenv
     $ source t2wenv/bin/activate
-    (glenv)$ pip install -r requirements.txt
+    (glenv)$ pip install -r Tor2web-3.0/requirements.txt
     $ export PYTHONPATH=`pwd`
 
 Install the proper tor2web init script (actually only debian/ubuntu one exists):
