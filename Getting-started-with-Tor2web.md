@@ -161,11 +161,17 @@ Install the proper tor2web init script (actually only debian/ubuntu one exists):
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
 As a quick example to create self-signed ones, you can use the following commands:
 
-    TODO: openssl command line list
+    cd /home/tor2web/Tor2web-3.0/data/certs/
+    openssl genrsa -out tor2web-key.pem 2048
+    openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
+    openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
+    openssl dhparam -out tor2web-dh.pem 2048
+
 
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
-    openssl dhparam -out Tor2web-3.0/data/certs/tor2web.dh 1024
+    cd /home/tor2web/Tor2web-3.0/data/certs/
+    openssl dhparam -out tor2web-dh.pem 2048
 
 Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from example:
 
