@@ -10,7 +10,7 @@ nodename = [UNIQUE_IDENTIFIER]
 </code></pre>
 
 ### Data Dir
-This is the  identifiactor used when t2w need to send feed/debug/abuse notices to node administrators.
+This is the path to the Tor2web data directort (default: ./data)
 <pre><code>
 datadir = [PATH]
 </code></pre>
