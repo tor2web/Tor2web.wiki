@@ -9,6 +9,12 @@ This is the node identifiactor used when t2w need to send feed/debug/abuse notic
 nodename = [UNIQUE_IDENTIFIER]
 </code></pre>
 
+### Data Dir
+This is the  identifiactor used when t2w need to send feed/debug/abuse notices to node administrators.
+<pre><code>
+datadir = [PATH]
+</code></pre>
+
 ### Base Host
 This is the base hostname for the current tor2web node.
 If you run Tor2web on your own domain with your own digital certificate, adjust it to your own domain name.
@@ -46,9 +52,6 @@ In order to setup SSL:
 
 <pre><code>
 # SSL configuration
-sslkeyfile = certs/tor2web.key
-sslcertfile = certs/tor2web-intermediate.pem
-ssldhfile = certs/tor2web.dh
 cipher_list = DHE-RSA-AES256-SHA:DHE-DSS-AES256-SHA:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA
 </code></pre>
 
