@@ -66,7 +66,6 @@ To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
 
 <pre><code>
 logreqs = False
-accesslogpath = logs/access.log
 </code></pre>
 
 ### Debug Logs
@@ -78,7 +77,6 @@ It does not provide any kind of privacy sanitization and has to be enabled only 
 <pre><code>
 debugtostdout = False
 debugmode = False
-debuglogpath = logs/debug.log
 </code></pre>
 
 # Blocking and Blocklists
