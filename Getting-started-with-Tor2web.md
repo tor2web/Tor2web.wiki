@@ -147,13 +147,15 @@ Download the up-to-date Tor2web software:
 ## Install Tor2Web Requirements
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
-    $ virtualenv -p python2.7 t2wenv
-    $ source t2wenv/bin/activate
-    (glenv)$ pip install -r Tor2web-3.0/requirements.txt
-    $ export PYTHONPATH=`pwd`
+    cd /home/tor2web/
+    virtualenv -p python2.7 t2wenv
+    source t2wenv/bin/activate
+    pip install -r Tor2web-3.0/requirements.txt
+    export PYTHONPATH=`pwd`
 
 Install the proper tor2web init script (actually only debian/ubuntu one exists):
 
+    cd /home/tor2web/
     cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
@@ -175,11 +177,13 @@ Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
 Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from example:
 
+    cd /home/tor2web/
     cp Tor2web-3.0/tor2web.conf.example Tor2web-3.0/tor2web.conf
     vi Tor2web-3.0/tor2web.conf
 
 Create empty access.log and debug.log files with user permissions to permit log rotation:
 
+    cd /home/tor2web/
     touch Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log 
     chown tor2web:tor2web Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log
 
