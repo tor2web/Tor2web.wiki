@@ -146,8 +146,8 @@ Download the up-to-date Tor2web software:
 ## Install Tor2Web Requirements
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
-    $ virtualenv -p python2.7 Tor2web-3.0/t2wenv
-    $ source Tor2web-3.0/t2wenv/bin/activate
+    $ virtualenv -p python2.7 t2wenv
+    $ source t2wenv/bin/activate
     (glenv)$ pip install -r requirements.txt
     $ export PYTHONPATH=`pwd`
 
@@ -157,14 +157,14 @@ Install the proper tor2web init script (actually only debian/ubuntu one exists):
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
-Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/certs
+Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
 As a quick example to create self-signed ones, you can use the following commands:
 
     TODO: openssl command line list
 
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
-    openssl dhparam -out certs/tor2web.dh 1024
+    openssl dhparam -out Tor2web-3.0/data/certs/tor2web.dh 1024
 
 Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from example:
 
@@ -173,8 +173,8 @@ Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from exam
 
 Create empty access.log and debug.log files with user permissions to permit log rotation:
 
-    touch Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log 
-    chown tor2web:tor2web Tor2web-3.0/logs/debug.log Tor2web-3.0/logs/access.log
+    touch Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log 
+    chown tor2web:tor2web Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log
 
 Start Tor2web:
 
