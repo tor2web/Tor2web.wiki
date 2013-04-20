@@ -63,14 +63,6 @@ The structure of the file is:
 # Logging
 Logging is a sensitive issues and by default a Tor2web node running in production with no particular problem, must have any kind of logging disabled.
 
-### Request Logging
-Request logging log all the HTTP requests in apache format. 
-To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
-
-<pre><code>
-logreqs = False
-</code></pre>
-
 ### Debug Logs
 
 Debug logs contain very detailed and verbose logs about Tor2web internal software execution workflow.
@@ -80,6 +72,14 @@ It does not provide any kind of privacy sanitization and has to be enabled only 
 <pre><code>
 debugtostdout = False
 debugmode = False
+</code></pre>
+
+### Request Logging
+Request logging log all the HTTP requests in apache format. 
+To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
+
+<pre><code>
+logreqs = False
 </code></pre>
 
 # Blocking and Blocklists
