@@ -167,7 +167,6 @@ As a quick example to create self-signed ones, you can use the following command
     openssl genrsa -out tor2web-key.pem 2048
     openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
     openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
-    openssl dhparam -out tor2web-dh.pem 2048
 
 
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
