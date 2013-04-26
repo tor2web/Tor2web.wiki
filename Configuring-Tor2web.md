@@ -89,8 +89,16 @@ It's important to underline that Tor2web does not censor or block a website, but
 
 Even in case of URL blocking, Tor2web invite the user to download Tor Browser Bundle and access directly to the Tor Hidden Service on .onion domain.
 
-### Configuring Blocklist
-Blocklist elements are not saved locally in clear-text but as md5 hashs
+### Configuring Access lists
+Tor2web can work in three modes: BLACKLIST MODE, WHITELIST MODE and TRANSLATION MODE.
+The MODE can be set with the following config statement
+<pre><code>
+mode = BLACKLIST
+</code></pre>
+
+#### BLACKLIST MODE
+In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and urls.
+Blocklist elements are not saved locally in clear-text but as md5 hashes.
 
 The hashed blocklist is read from the file configured as follow:
 <pre><code>
@@ -135,6 +143,19 @@ The urls inside list/blocklist_cleartex.txt may have the following formats:
 This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
 
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
+
+#### WHITELIST MODE
+In WHITELIST MODE Tor2web blocks allow access only to configured Hidden Services and urls.
+Whitelist elements are saved locally in clear-text.
+
+
+#### TRANSLATION MODE
+In TRANSLATION MODE Tor2web allow access only to a configured Hidden Services.
+To configure the accessible onion address the onion confg setting must be used.
+The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt35.onion/url
+
+mode = TRANSLATION
+onion = kpvz7ki2v5agwt35.onion
 
 ### Blocking Crawler with robots
 Tor2web has to make his best to block and cleanup Tor2web content away from google and search engine.
