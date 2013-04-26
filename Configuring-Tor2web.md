@@ -64,7 +64,6 @@ The structure of the file is:
 Logging is a sensitive issues and by default a Tor2web node running in production with no particular problem, must have any kind of logging disabled.
 
 ### Debug Logs
-
 Debug logs contain very detailed and verbose logs about Tor2web internal software execution workflow.
 
 It does not provide any kind of privacy sanitization and has to be enabled only in extreme-condition when it's not possible to debug / reproduce a problem on development system.
@@ -126,10 +125,10 @@ For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blockl
 
 Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
-### Importing bulk blocklist
+##### Importing bulk blocklist
 Actually Tor2web permits also to import a cleatext blocklist.
 
-The cleartext blocklist is read from the file configured as follow:
+The cleartext blocklist is read from the file configured as follows:
 <pre><code>
 blocklist_cleartext = lists/blocklist_cleartext.txt
 </code></pre>
@@ -140,7 +139,7 @@ The urls inside list/blocklist_cleartex.txt may have the following formats:
 * BLABLABLA.onion
 * BLABLABLA.onion/path/index.hml
 
-### Remotely importing blocklist 
+##### Remotely importing blocklist 
 This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
 
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
