@@ -81,7 +81,7 @@ To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
 logreqs = False
 </code></pre>
 
-# Blocking and Blocklists
+# Access and Blacklists
 Tor2web, in order to be kept online with reduced server takedown risks, require the setup of several blocking acting as a filter.
 
 It's important to underline that Tor2web does not censor or block a website, but just avoid exposing a specific Tor Hidden Service to the internet.
@@ -98,55 +98,55 @@ mode = BLACKLIST
 #### BLACKLIST MODE
 In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and urls.
 
-Blocklist elements are not saved locally in clear-text but as md5 hashes.
+Blacklist elements are not saved locally in clear-text but as md5 hashes.
 
-The hashed blocklist is read from the file "lists/blocklist_hashed.txt".
-The blocklist format is just an md5 of the resource.
+The hashed blacklist is read from the file "lists/blacklist_hashed.txt".
+The blacklist format is just an md5 of the resource.
 Actually Tor2web permits to filter out:
 * entire HS, i.e BLABLABLA.onion
 * a specific HS page, i.e. BLABLABLA.onion/path/index.hml
 
-For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blocklist:
+For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blacklist:
 
   echo -e "BLAHBLAHBLAH.onion\c" | md5sum
 
   a81be903ead77f44a8813c8718154570
 
-Then edit lists/blocklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
+Then edit lists/blacklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
 
-For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blocklist:
+For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blacklist:
 
   echo -e "BLAHBLAHBLAH.onion/path/index.html\c" | md5sum
 
   3c6de996ed61f5cd69c86deab89e3eef
 
-Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
+Then edit lists/blacklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
-##### Importing bulk blocklist
-Actually Tor2web permits also to import a cleartext blocklist.
+##### Importing bulk blacklist
+Actually Tor2web permits also to import a cleartext blacklist.
 
-The cleartext blocklist is read from the file "lists/blocklist_cleartext.txt".
+The cleartext blacklist is read from the file "lists/blacklist_cleartext.txt".
 
 When runned Tor2web looks at that file, imports all the urls it found, calculates the hash, makes a merge with the hashed list, and than flushs the cleartext list for security reasons.
 
-The urls inside list/blocklist_cleartex.txt may have the following formats:
+The urls inside list/blacklist_cleartex.txt may have the following formats:
 * BLABLABLA.onion
 * BLABLABLA.onion/path/index.hml
 
-##### Remotely importing blocklist 
-This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
+##### Remotely importing blacklist 
+This feature let you import a remote blacklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blacklist.
 
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
 
 #### WHITELIST MODE
-In WHITELIST MODE Tor2web blocks allow access only to configured Hidden Services and urls.
+In WHITELIST MODE Tor2web allows access only to configured Hidden Services and urls.
 
 Whitelist elements are saved locally in clear-text.
 
 #### TRANSLATION MODE
-In TRANSLATION MODE Tor2web allow access only to a configured Hidden Services.
+In TRANSLATION MODE Tor2web allows access only to a configured Hidden Services.
 
-To configure the accessible onion address the onion confg setting must be used.
+To configure the accessible onion address the onion config setting must be used.
 
 The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt35.onion/url:
 
