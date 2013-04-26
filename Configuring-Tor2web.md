@@ -100,11 +100,8 @@ In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and u
 
 Blocklist elements are not saved locally in clear-text but as md5 hashes.
 
-The hashed blocklist is read from the file configured as follow:
-<pre><code>
-blocklist_hashed = lists/blocklist_hashed.txt
-</code></pre>
-he blocklist format is just an md5 of the resource.
+The hashed blocklist is read from the file "lists/blocklist_hashed.txt".
+The blocklist format is just an md5 of the resource.
 Actually Tor2web permits to filter out:
 * entire HS, i.e BLABLABLA.onion
 * a specific HS page, i.e. BLABLABLA.onion/path/index.hml
@@ -126,12 +123,9 @@ For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blockl
 Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
 ##### Importing bulk blocklist
-Actually Tor2web permits also to import a cleatext blocklist.
+Actually Tor2web permits also to import a cleartext blocklist.
 
-The cleartext blocklist is read from the file configured as follows:
-<pre><code>
-blocklist_cleartext = lists/blocklist_cleartext.txt
-</code></pre>
+The cleartext blocklist is read from the file "lists/blocklist_cleartext.txt".
 
 When runned Tor2web looks at that file, imports all the urls it found, calculates the hash, makes a merge with the hashed list, and than flushs the cleartext list for security reasons.
 
