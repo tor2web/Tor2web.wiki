@@ -146,7 +146,8 @@ Whitelist elements are saved locally in clear-text.
 #### TRANSLATION MODE
 In TRANSLATION MODE Tor2web allows access only to a configured Hidden Services.
 
-To configure the accessible onion address the onion config setting must be used.
+With this mode Tor2web act as a "reverse proxy" for a single server/hostname and it's typically used for applications such as [GlobaLeaks](https://github.com/globaleaks/globaleaks).
+To configure the accessible onion address the "onion" config setting must be used.
 
 The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt35.onion/url:
 
