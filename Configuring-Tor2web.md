@@ -98,6 +98,8 @@ mode = BLACKLIST
 #### BLACKLIST MODE
 In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and urls.
 
+This is the default and only way to use Tor2web as part of the public network.
+
 Blacklist elements are not saved locally in clear-text but as md5 hashes.
 
 The hashed blacklist is read from the file "lists/blacklist_hashed.txt".
@@ -138,11 +140,6 @@ This feature let you import a remote blacklist, this probably due to the intenti
 
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
 
-#### WHITELIST MODE
-In WHITELIST MODE Tor2web allows access only to configured Hidden Services and urls.
-
-Whitelist elements are saved locally in clear-text.
-
 #### TRANSLATION MODE
 In TRANSLATION MODE Tor2web allows access only to a configured Hidden Services.
 
@@ -155,6 +152,13 @@ The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt
 mode = TRANSLATION
 onion = kpvz7ki2v5agwt35.onion
 </code></pre>
+
+#### WHITELIST MODE
+In WHITELIST MODE Tor2web allows access only to configured Hidden Services and urls.
+
+Whitelist elements are saved locally in clear-text.
+
+This mode is experimental and has still never been used. If you use it, please spot bugs and improve documentation.
 
 ### Blocking Crawler with robots
 Tor2web has to make his best to block and cleanup Tor2web content away from google and search engine.
