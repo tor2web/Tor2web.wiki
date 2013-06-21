@@ -147,11 +147,13 @@ Download the up-to-date Tor2web software:
 ## Install Tor2Web Requirements
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
-    python Tor2web-3.0/setup.py install
+    cd /home/tor2web/Tor2web-3.0
+    python setup.py install
 
 Install the proper tor2web init script (actually only debian/ubuntu one exists):
 
-    cp Tor2web-3.0/contrib/debian/tor2web.init /etc/init.d/tor2web
+    cd /home/tor2web/Tor2web-3.0
+    cp contrib/debian/tor2web.init /etc/init.d/tor2web
     chmod 755 /etc/init.d/tor2web
     update-rc.d tor2web defaults
 
