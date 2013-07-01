@@ -146,17 +146,10 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     apt-get update
     apt-get install tor2web
 
-Install the proper tor2web init script (actually only debian/ubuntu one exists):
-
-    cd /home/tor2web/Tor2web-3.0
-    cp contrib/debian/tor2web.init /etc/init.d/tor2web
-    chmod 755 /etc/init.d/tor2web
-    update-rc.d tor2web defaults
-
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
 As a quick example to create self-signed ones, you can use the following commands:
 
-    cd /home/tor2web/Tor2web-3.0/data/certs/
+    cd /home/tor2web/certs/
     openssl genrsa -out tor2web-key.pem 2048
     openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
     openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
@@ -164,20 +157,13 @@ As a quick example to create self-signed ones, you can use the following command
 
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
-    cd /home/tor2web/Tor2web-3.0/data/certs/
+    cd /home/tor2web/certs/
     openssl dhparam -out tor2web-dh.pem 2048
 
-Configure the tor2web options inside Tor2web-3.0/tor2web.conf starting from example:
+Configure the tor2web options inside /etc/tor2web.conf starting from example:
 
-    cd /home/tor2web/
-    cp Tor2web-3.0/tor2web.conf.example /etc/tor2web.conf
+    cp /etc/tor2web.conf.example /etc/tor2web.conf
     vi /etc/tor2web.conf
-
-Create empty access.log and debug.log files with user permissions to permit log rotation:
-
-    cd /home/tor2web/
-    touch Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log 
-    chown tor2web:tor2web Tor2web-3.0/data/logs/debug.log Tor2web-3.0/data/logs/access.log
 
 Start Tor2web:
 
