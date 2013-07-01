@@ -142,7 +142,7 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
 ## Install Tor2web
 
-    echo "deb http://dl.bintray.com/globaleaks/deb /" /etc/apt/sources.list
+    echo "deb http://dl.bintray.com/globaleaks/deb /" >> /etc/apt/sources.list
     apt-get update
     apt-get install tor2web
 
