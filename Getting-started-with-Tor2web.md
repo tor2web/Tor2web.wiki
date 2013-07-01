@@ -132,23 +132,19 @@ Now build the modified Tor:
 Et voilà, tor it's now ready for Tor2web.
 
 # Install Tor2web
-To install Tor2web we must before install it's own requirements.
-
-## Install Tor2web
-Create a tor2web user and group on the target OS:
-
-    useradd -U -s /sbin/nologin -d /home/tor2web/ -m tor2web
-
-Download the up-to-date Tor2web software:
-
-    cd /home/tor2web
-    git clone https://github.com/globaleaks/Tor2web-3.0.git
 
 ## Install Tor2Web Requirements
+To install Tor2web we must before install it's own requirements.
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
-    cd /home/tor2web/Tor2web-3.0
-    python setup.py install
+    wget https://raw.github.com/globaleaks/GLBackend/master/requirements.txt
+    pip install -r requirements.txt
+
+## Install Tor2web
+
+    echo "deb http://dl.bintray.com/globaleaks/deb /" /etc/apt/sources.list
+    apt-get update
+    apt-get install tor2web
 
 Install the proper tor2web init script (actually only debian/ubuntu one exists):
 
