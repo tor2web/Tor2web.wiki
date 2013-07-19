@@ -137,7 +137,7 @@ Et voilà, tor it's now ready for Tor2web.
 To install Tor2web we must before install it's own requirements.
 Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
 
-    wget https://raw.github.com/globaleaks/GLBackend/master/requirements.txt
+    wget https://raw.github.com/globaleaks/Tor2web-3.0/master/requirements.txt
     pip install -r requirements.txt
 
 ## Install Tor2web
