@@ -100,43 +100,43 @@ In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and u
 
 This is the default and only way to use Tor2web as part of the public network.
 
-Blacklist elements are not saved locally in clear-text but as md5 hashes.
+Blocklist elements are not saved locally in clear-text but as md5 hashes.
 
-The hashed blacklist is read from the file "lists/blacklist_hashed.txt".
-The blacklist format is just an md5 of the resource.
+The hashed blocklist is read from the file "lists/blocklist_hashed.txt".
+The blocklist format is just an md5 of the resource.
 Actually Tor2web permits to filter out:
 * entire HS, i.e BLABLABLA.onion
 * a specific HS page, i.e. BLABLABLA.onion/path/index.hml
 
-For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blacklist:
+For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blocklist:
 
   echo -e "BLAHBLAHBLAH.onion\c" | md5sum
 
   a81be903ead77f44a8813c8718154570
 
-Then edit lists/blacklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
+Then edit lists/blocklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
 
-For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blacklist:
+For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blocklist:
 
   echo -e "BLAHBLAHBLAH.onion/path/index.html\c" | md5sum
 
   3c6de996ed61f5cd69c86deab89e3eef
 
-Then edit lists/blacklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
+Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
-##### Importing bulk blacklist
-Actually Tor2web permits also to import a cleartext blacklist.
+##### Importing bulk blocklist
+Actually Tor2web permits also to import a cleartext blocklist.
 
-The cleartext blacklist is read from the file "lists/blacklist_cleartext.txt".
+The cleartext blocklist is read from the file "lists/blocklist_cleartext.txt".
 
 When runned Tor2web looks at that file, imports all the urls it found, calculates the hash, makes a merge with the hashed list, and than flushs the cleartext list for security reasons.
 
-The urls inside list/blacklist_cleartex.txt may have the following formats:
+The urls inside list/blocklist_cleartex.txt may have the following formats:
 * BLABLABLA.onion
 * BLABLABLA.onion/path/index.hml
 
-##### Remotely importing blacklist 
-This feature let you import a remote blacklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blacklist.
+##### Remotely importing blocklist 
+This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
 
 This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
 
