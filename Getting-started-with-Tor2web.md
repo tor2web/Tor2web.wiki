@@ -6,7 +6,7 @@ The requirements to setup a Tor2web 3.0 node are as follow:
 * A Domain Name (you can use your own)
 * DNS Servers
 * Wildcard digital certificate
-* Debian Linux Server 
+* Ubuntu/Debian Linux Server 
 * Public IP address with available free TCP port 80 and 443
 
 # Architectures
