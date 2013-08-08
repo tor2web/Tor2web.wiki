@@ -146,6 +146,9 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     apt-get update
     apt-get install tor2web
 
+**XXX** the above repository is not signed. We **must** install only signed packages.
+
+
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
 As a quick example to create self-signed ones, you can use the following commands:
 
