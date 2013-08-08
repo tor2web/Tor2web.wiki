@@ -45,10 +45,11 @@ This is the future of Tor2web, now in research, described on https://github.com/
     cd ~/tor2web-buildenv
 
     apt-get update && apt-get upgrade
+    apt-get install wget vim python-dev
 
 On debian:
 
-    apt-get install wget python-pip vim python-dev
+    apt-get install python-pip
 
 On ubuntu:
 
