@@ -45,7 +45,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
     cd ~/tor2web-buildenv
 
     apt-get update && apt-get upgrade
-    apt-get install wget vim python-dev
+    apt-get install python-software-properties wget vim python-dev
 
 On debian:
 
@@ -151,7 +151,7 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
 ## Install Tor2web
 
-    add_repository 'deb http://deb.globaleaks.org/ unstable/'
+    add-apt-repository 'deb http://deb.globaleaks.org/ unstable/'
     gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
     apt-get update
     apt-get install tor2web
