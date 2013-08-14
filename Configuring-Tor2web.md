@@ -27,10 +27,12 @@ basehost = tor2web.org
 Configure the port running Tor2web
 
 <pre><code>
-transport = BOTH # this transport setting allow you to
-                 # - enable only http: HTTP
-                 # - enable only https: HTTPS
-                 # - enable both http and https with forced redirect over https: BOTH
+transport = BOTH
+# the above transport setting allow you to
+# - enable only http: HTTP
+# - enable only https: HTTPS
+# - enable both http and https with forced redirect over https: BOTH
+
 listen_ipv4 = [LISTENING_IPV4_ADDRESS]
 listen_ipv6 = [LISTENING_IPV6_ADDRESS]
 listen_port_http = 80
