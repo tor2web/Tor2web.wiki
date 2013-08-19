@@ -166,16 +166,19 @@ Whitelist elements are saved locally in clear-text.
 This mode is experimental and has still never been used. If you use it, please spot bugs and improve documentation.
 
 ### Blocking Crawler with robots
-Tor2web has to make his best to block and cleanup Tor2web content away from google and search engine.
+Tor2web has to make his best to block and cleanup Tor2web content away from google and others search engines.
 
 The first method to block is to provide always a /robots.txt that does not allow crawling.
+Default Tor2web robots.txt is loaded from /usr/share/tor2web/static/robots.txt
+The default file can be overridden in /home/tor2web/static/robots.txt
 
-    blockcrawl = True
+    overriderobotstxt = True
 
 ### Blocking Crawlers's User Agents
-The secondo method to block search engine is to blacklist specific User Agents.
+The second method to block search engine is to blacklist specific User Agents.
+Default Tor2web User Agents list is loaded from /usr/share/tor2web/lists/blocked_ua.txt
 
-    blocked_ua = lists/blocked_ua.txt
+    blockcrawl = True
 
 # Notification Settings
 Tor2web maintenance require to handle abuse notification and to spot bugs and issues in the software.
