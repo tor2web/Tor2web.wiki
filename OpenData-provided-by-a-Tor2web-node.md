@@ -15,7 +15,7 @@ e.g.: https://eqt5g4fuenphqinx.tor2web.org/antanistaticmap/stats/yesterday
                 "id": "mnekasnev5o4znok",
                 "access_count": 31
             }
-       ]
+        ]
     }
 
 # Privacy Considerations
