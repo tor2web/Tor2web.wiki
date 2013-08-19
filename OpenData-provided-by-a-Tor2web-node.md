@@ -16,4 +16,10 @@ e.g.: https://eqt5g4fuenphqinx.tor2web.org/antanistaticmap/stats/yesterday
                 "access_count": 31
             }
        ]
-   }
+    }
+
+# Privacy Considerations
+
+This specific data format has been designed in order to not leak any realtime information regarding user acces.
+
+Only 'yesterday' data is keept in memory (RAM) and never saved to disk.
