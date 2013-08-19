@@ -177,8 +177,6 @@ The first method to block is to provide always a /robots.txt that does not allow
 
 Default Tor2web robots.txt is loaded from /usr/share/tor2web/static/robots.txt
 
-The default file can be overridden in /home/tor2web/static/robots.txt
-
     overriderobotstxt = True
 
 ### Blocking Crawlers's User Agents
