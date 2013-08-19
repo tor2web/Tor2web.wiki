@@ -13,6 +13,20 @@ This is the path to the Tor2web data directory (default: ./data)
 
     datadir = [PATH]
 
+This directory contains:
+
+    /certs [required]
+        a directory where tor2web looks for SSL certificates/key [required]
+
+    /logs [required]
+        a directory where tor2web keeps logs if logging is enabled
+
+    /templates [optional, needed for customization purposes] 
+        a directory that overrides /usr/share/tor2web/template 
+
+    /static [optional, needed for customization purposes] 
+        a directory that overrides /usr/share/tor2web/static 
+
 ### Base Host
 This is the base hostname for the current tor2web node.
 If you run Tor2web on your own domain with your own digital certificate, adjust it to your own domain name.
