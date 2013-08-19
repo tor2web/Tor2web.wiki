@@ -2,7 +2,7 @@ A Tor2web node offers OpenData statistics at the following uri: /antanistaticmap
 
 e.g.: https://eqt5g4fuenphqinx.tor2web.org/antanistaticmap/stats/yesterday
 
-# Respons Format
+# Data Format
 
     {
         "date": "2013-08-13",
