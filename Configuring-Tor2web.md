@@ -1,7 +1,7 @@
 # Intro
 This guide provide a complete overview of all the Tor2web configuration features, how to properly configure it, what to pay attention to
 
-# Base Configurationan
+# Base Configuration
 
 ### Node Name
 This is the node identifiactor used when t2w need to send feed/debug/abuse notices to node administrators.
@@ -145,7 +145,12 @@ The urls inside list/blocklist_cleartex.txt may have the following formats:
 ##### Remotely importing blocklist 
 This feature let you import a remote blocklist, this probably due to the intention of the node administration to delegate to another node administration the maintenance of the blocklist.
 
-This feature is still not implemented, please look at https://github.com/globaleaks/Tor2web-3.0/issues/25 
+    # The following configurations parametes permits to enable automatic fetching of blocklists 
+    # automatic_blocklist_updates_source = https://ahmia.fi/bannedMD5.txt
+    # automatic_blocklist_updates_refresh = 600
+
+The source parameter must contained an url.
+The refresh parameter must contain a integer expressing an interval in seconds.
 
 #### TRANSLATION MODE
 In TRANSLATION MODE Tor2web allows access only to a configured Hidden Services.
@@ -212,8 +217,6 @@ The example below use a gmail account.
     smtpmail = user@gmail.com
     smtpdomain = smtp.gmail.com
     smtpport = 587
-
-
 
 # Misc settings
 
