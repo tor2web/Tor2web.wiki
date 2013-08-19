@@ -16,7 +16,7 @@ This is the path to the Tor2web data directory (default: ./data)
 This directory contains:
 
     /certs [required]
-        a directory where tor2web looks for SSL certificates/key [required]
+        a directory where tor2web looks for SSL certificates/key
 
     /logs [required]
         a directory where tor2web keeps logs if logging is enabled
