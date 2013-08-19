@@ -5,47 +5,40 @@ This guide provide a complete overview of all the Tor2web configuration features
 
 ### Node Name
 This is the node identifiactor used when t2w need to send feed/debug/abuse notices to node administrators.
-<pre><code>
-nodename = [UNIQUE_IDENTIFIER]
-</code></pre>
+
+    nodename = [UNIQUE_IDENTIFIER]
 
 ### Data Dir
-This is the path to the Tor2web data directort (default: ./data)
-<pre><code>
-datadir = [PATH]
-</code></pre>
+This is the path to the Tor2web data directory (default: ./data)
+
+    datadir = [PATH]
 
 ### Base Host
 This is the base hostname for the current tor2web node.
 If you run Tor2web on your own domain with your own digital certificate, adjust it to your own domain name.
 If you run Tor2web under the Tor2web.org domain with DNS round robin, the use tor2web.org domain.
-<pre><code>
-basehost = tor2web.org
-</code></pre>
+
+    basehost = tor2web.org
 
 ### Listening IPs and Ports 
 Configure the port running Tor2web
 
-<pre><code>
-transport = BOTH
-# the above transport setting allow you to
-# - enable only http: HTTP
-# - enable only https: HTTPS
-# - enable both http and https with forced redirect over https: BOTH
+    transport = BOTH
+    # the above transport setting allow you to
+    # - enable only http: HTTP
+    # - enable only https: HTTPS
+    # - enable both http and https with forced redirect over https: BOTH
 
-listen_ipv4 = [LISTENING_IPV4_ADDRESS]
-listen_ipv6 = [LISTENING_IPV6_ADDRESS]
-listen_port_http = 80
-listen_port_https = 443
-</code></pre>
+    listen_ipv4 = [LISTENING_IPV4_ADDRESS]
+    listen_ipv6 = [LISTENING_IPV6_ADDRESS]
+    listen_port_http = 80
+    listen_port_https = 443
 
 ### Tor Configuration
 Tor2web must connect, to forward requests to Tor Hidden Services, to a Tor socks proxy that's usually listening on localhost in port 9050
 
-<pre><code>
-sockshost = 127.0.0.1
-socksport = 9050
-</code></pre>
+    sockshost = 127.0.0.1
+    socksport = 9050
 
 # Setup Built-in SSL
 With Tor2web 3.0 Tor2web now run with SSL built-in with no need of using NGINX or Apache like in previous versions of the software.
@@ -56,10 +49,8 @@ In order to setup SSL:
 * The DH seed (for PFS ciphers) must be generated and provided accordingly to the [Getting Started Guide instruction](https://github.com/globaleaks/Tor2web-3.0/wiki/Getting-started-with-tor2web)
 * The ciphers must be configured to work only with PFS enabled ciphers (default).
 
-<pre><code>
-# SSL configuration
-cipher_list = DHE-RSA-AES256-SHA:DHE-DSS-AES256-SHA:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA
-</code></pre>
+    # SSL configuration
+    cipher_list = DHE-RSA-AES256-SHA:DHE-DSS-AES256-SHA:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA
 
 The configuration of the intermediate certificate, along with the certificate, require you create a single file with the two PEM format files merged together.
 The structure of the file is:
@@ -69,23 +60,20 @@ The structure of the file is:
 # Logging
 Logging is a sensitive issues and by default a Tor2web node running in production with no particular problem, must have any kind of logging disabled.
 
+### Request Logging
+Request logging log all the HTTP requests in apache format. 
+To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
+
+    logreqs = False
+
+
 ### Debug Logs
 Debug logs contain very detailed and verbose logs about Tor2web internal software execution workflow.
 
 It does not provide any kind of privacy sanitization and has to be enabled only in extreme-condition when it's not possible to debug / reproduce a problem on development system.
 
-<pre><code>
-debugtostdout = False
-debugmode = False
-</code></pre>
-
-### Request Logging
-Request logging log all the HTTP requests in apache format. 
-To preserve privacy of users, the source IP address is logged as 127.0.0.1 .
-
-<pre><code>
-logreqs = False
-</code></pre>
+    debugmode = False
+    debugtostdout = False
 
 # Access and Blacklists
 Tor2web, in order to be kept online with reduced server takedown risks, require the setup of several blocking acting as a filter.
@@ -97,9 +85,7 @@ Even in case of URL blocking, Tor2web invite the user to download Tor Browser Bu
 ### Configuring Access lists
 Tor2web can work in three modes: BLACKLIST MODE, WHITELIST MODE and TRANSLATION MODE.
 The MODE can be set with the following config statement
-<pre><code>
-mode = BLACKLIST
-</code></pre>
+    mode = BLACKLIST
 
 #### BLACKLIST MODE
 In BLACKLIST MODE Tor2web blocks access only to configured Hidden Services and urls.
@@ -154,10 +140,8 @@ To configure the accessible onion address the "onion" config setting must be use
 
 The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt35.onion/url:
 
-<pre><code>
-mode = TRANSLATION
-onion = kpvz7ki2v5agwt35.onion
-</code></pre>
+    mode = TRANSLATION
+    onion = kpvz7ki2v5agwt35.onion
 
 #### WHITELIST MODE
 In WHITELIST MODE Tor2web allows access only to configured Hidden Services and urls.
@@ -171,16 +155,12 @@ Tor2web has to make his best to block and cleanup Tor2web content away from goog
 
 The first method to block is to provide always a /robots.txt that does not allow crawling.
 
-<pre><code>
-blockcrawl = True
-</code></pre>
+    blockcrawl = True
 
 ### Blocking Crawlers's User Agents
 The secondo method to block search engine is to blacklist specific User Agents.
 
-<pre><code>
-blocked_ua = lists/blocked_ua.txt
-</code></pre>
+    blocked_ua = lists/blocked_ua.txt
 
 # Notification Settings
 Tor2web maintenance require to handle abuse notification and to spot bugs and issues in the software.
@@ -192,16 +172,12 @@ The abuse notification are received when a user visiting a specific URL consider
 
 By default Tor2web use a private, non-archived mailing list to receive abuses requests.
 
-<pre><code>
-smtpmailto_notifications = tor2web-abuse AT lists DOT tor2web DOT org
-</code></pre>
+    smtpmailto_notifications = tor2web-abuse AT lists DOT tor2web DOT org
 
 ### Exception Handling Notification
 In case of non handled software exception tor2web will send alert and notifications.
 
-<pre><code>
-smtpmailto_exceptions = your email to receive exception handling
-</code></pre>
+    smtpmailto_exceptions = your email to receive exception handling
 
 ### Email Account for Notification
 
@@ -209,14 +185,13 @@ Below the configuration for the email account used to send email notification.
 
 The example below use a gmail account.
 
-<pre><code>
-# Mail configuration for automatic exceptions notification and user abuse notice 
-smtpuser = user@gmail.com
-smtppass = password
-smtpmail = user@gmail.com
-smtpdomain = smtp.gmail.com
-smtpport = 587
-</code></pre>
+    # Mail configuration for automatic exceptions notification and user abuse notice 
+    smtpuser = user@gmail.com
+    smtppass = password
+    smtpmail = user@gmail.com
+    smtpdomain = smtp.gmail.com
+    smtpport = 587
+
 
 
 # Misc settings
@@ -225,14 +200,10 @@ smtpport = 587
 Tor2web detect Tor users connecting to Tor2web and redirect them to the TorHS .onion address.
 To do so, it download from oonionoo the databases of Tor Exit Node once every X seconds, by default 10 minutes.
 
-<pre><code>
-exit_nodes_list_refresh = 600
-</code></pre>
+    exit_nodes_list_refresh = 600
 
 ### Tor2web Mirrors
 By default Tor2web show alternative domains and links in the banner included in proxified pages.
 The list of alternative domains to show if configurable.
 
-<pre><code>
-mirror = [tor2web.fi, tor2web.blutmagie.de, onion.sh]
-</code></pre>
+    mirror = [tor2web.fi, tor2web.blutmagie.de, onion.sh]
