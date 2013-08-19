@@ -49,7 +49,8 @@ In order to setup SSL:
 * The DH seed (for PFS ciphers) must be generated and provided accordingly to the [Getting Started Guide instruction](https://github.com/globaleaks/Tor2web-3.0/wiki/Getting-started-with-tor2web)
 * The ciphers must be configured to work only with PFS enabled ciphers (default).
 
-    # SSL configuration
+# SSL configuration
+
     cipher_list = DHE-RSA-AES256-SHA:DHE-DSS-AES256-SHA:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA
 
 The configuration of the intermediate certificate, along with the certificate, require you create a single file with the two PEM format files merged together.
