@@ -218,13 +218,13 @@ The example below use a gmail account.
 # Misc settings
 
 ### Redirect Tor users.
-Tor2web detect Tor users connecting to Tor2web and redirect them to the TorHS .onion address.
+Tor2web detects Tor users connecting to Tor2web and redirect them to the TorHS .onion address.
 To do so, it download from oonionoo the databases of Tor Exit Node once every X seconds, by default 10 minutes.
 
     exit_nodes_list_refresh = 600
 
 ### Tor2web Mirrors
-By default Tor2web show alternative domains and links in the banner included in proxified pages.
+By default Tor2web shows alternative domains and links in the banner included in proxified pages.
 The list of alternative domains to show if configurable.
 
-    mirror = [tor2web.fi, tor2web.blutmagie.de, onion.sh]
+    mirror = [tor2web.org, tor2web.fi, tor2web.blutmagie.de, onion.sh, onion.to]
