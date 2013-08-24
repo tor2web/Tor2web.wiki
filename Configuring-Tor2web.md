@@ -1,5 +1,5 @@
 # Intro
-This guide provide a complete overview of all the Tor2web configuration features, how to properly configure it, what to pay attention to
+This guide provide a complete overview of all the Tor2web configuration features and how to properly configure it.
 
 # Base Configuration
 
@@ -36,7 +36,7 @@ If you run Tor2web under the Tor2web.org domain with DNS round robin, the use to
 
 ### Multiprocessing
 Tor2web can be configured to run using multiprocessing.
-It suggested to configure a number of processes = (number of cores + 1)
+It's suggested to configure a number of processes = (number of cores + 1)
 
 The number of request before process replacement can be configured as well; this offer the protection from memory leaks that could be present in tor2web or in external libraries.
 
