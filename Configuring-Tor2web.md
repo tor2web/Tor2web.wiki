@@ -38,7 +38,7 @@ If you run Tor2web under the Tor2web.org domain with DNS round robin, the use to
 Tor2web can be configured to run using multiprocessing.
 It suggested to configure a number of processes = (number of cores + 1)
 
-The number of request before process replacement can be configured as well. This offer the protection from memory leaks that could be present in tor2web or in external libraries.
+The number of request before process replacement can be configured as well; this offer the protection from memory leaks that could be present in tor2web or in external libraries.
 
     processes = 5
     requests_per_process = 10000
