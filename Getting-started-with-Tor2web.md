@@ -148,7 +148,7 @@ In order to enable Tor2web in Perfect Forward Secrecy we need to build a patched
     wget https://pypi.python.org/packages/source/p/pyOpenSSL/pyOpenSSL-0.13.1.tar.gz
     tar zxvf pyOpenSSL-0.13.1.tar.gz
     cd pyOpenSSL-0.13.1
-    curl https://raw.github.com/globaleaks/Tor2web-3.0/master/contrib/pyopenssl/echd_patch
+    wget https://raw.github.com/globaleaks/Tor2web-3.0/master/contrib/pyopenssl/echd_patch
     patch -p1 < echd_patch
     python setup.py install
 
