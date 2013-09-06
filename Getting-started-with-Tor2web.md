@@ -140,6 +140,17 @@ Now build the modified Tor:
 
 Et voilà, tor it's now ready for Tor2web.
 
+# Install pyOpenSSL with (Perfect Forward Secrecy) PFS patch
+mkdir ~/pyopenssl-buildenv
+cd ~/pyopenssl-buildenv
+wget https://pypi.python.org/packages/source/p/pyOpenSSL/pyOpenSSL-0.13.1.tar.gz
+tar zxvf pyOpenSSL-0.13.1.tar.gz
+cd pyOpenSSL-0.13.1
+https://github.com/globaleaks/Tor2web-3.0/blob/master/contrib/pyopenssl/echd_patch
+patch -p1 < echd_patch
+python setup.py install
+
+
 # Install Tor2web
 
 ## Install Tor2Web Requirements
