@@ -58,7 +58,7 @@ On ubuntu:
 
 # Install Tor
 
-## Build Tor with Tor2web mode and and some patches
+## Build Tor with Tor2web mode and some patches
 
 In order to improve Tor2web performance and fix certain specific Tor2web issues it's important to rebuild tor.
 Note that the built Tor client cannot be used for anything else other than Tor2web.
@@ -155,8 +155,6 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
     apt-get update
     apt-get install tor2web
-
-**XXX** the above repository is not signed. We **must** install only signed packages.
 
 
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
