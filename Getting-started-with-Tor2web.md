@@ -37,7 +37,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
 
 # Operating system
 
-**TODO**: Notes on installation of operating systems, which packages starting from basic ubuntu/debian installation.
+**TODO**: Notes on installation on different operating systems with description of the main needed packages.
 
 # Install Preliminary Utilities
 
