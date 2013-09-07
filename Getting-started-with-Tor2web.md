@@ -136,7 +136,7 @@ Now build the modified Tor:
 
     debuild -rfakeroot -uc -us
     cd ..
-    sudo dpkg -i tor_*.deb
+    sudo dpkg -i tor*.deb
 
 Et voilà, tor it's now ready for Tor2web.
 
