@@ -166,6 +166,7 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
     add-apt-repository 'deb http://deb.globaleaks.org/ unstable/'
     gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
+    gpg --export 0x24045008 | sudo apt-key add -
     apt-get update
     apt-get install tor2web
 
