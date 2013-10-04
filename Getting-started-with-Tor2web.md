@@ -130,7 +130,7 @@ Change:
 
 To:
 
-   V(Tor2webMode,                 BOOL,     "1"),
+    V(Tor2webMode,                 BOOL,     "1"),
 
 Now build the modified Tor:
 
