@@ -5,7 +5,7 @@ Please consider them as HIGHLY experimental.
 Additionally the list of EntryNodes to be used, must be updated by using some kind of dynamic logic to only select stable and high-performance Tor Relays.
 
 Those set of modifications should be done to /etc/tor/torrc file:
-{{{
+```
 # disable adaptive circuit building timeout (we want to set it statically)
 LearnCircuitBuildTimeout 0
 # Try to build a circuit for 40 seconds (so it will try 4 time)
@@ -31,4 +31,4 @@ OptimisticData 1
 Tor2webMode 1
 # Use only faster handshake protocol "ntor"
 UseNTorHandshake 1
-}}}
+```
