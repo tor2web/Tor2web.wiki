@@ -31,4 +31,10 @@ OptimisticData 1
 Tor2webMode 1
 # Use only faster handshake protocol "ntor"
 UseNTorHandshake 1
+* SSLv3, TLS handshake, Finished (20):
+# Fetch directory authority immediately, to reduce the impact of Tor process reload
+FetchDirInfoEarly 1
+FetchDirInfoExtraEarly 1
+# Disable Safe Logging (for debugging purpose, during the analysis of performance improvements)
+SafeLogging 0
 ```
