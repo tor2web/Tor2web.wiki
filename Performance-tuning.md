@@ -29,9 +29,6 @@ SocksTimeout 41
 OptimisticData 1
 # Tor2web mode enabled
 Tor2webMode 1
-# Use only faster handshake protocol "ntor"
-UseNTorHandshake 1
-* SSLv3, TLS handshake, Finished (20):
 # Fetch directory authority immediately, to reduce the impact of Tor process reload
 FetchDirInfoEarly 1
 FetchDirInfoExtraEarly 1
