@@ -25,8 +25,6 @@ MaxCircuitDirtiness 7200
 MaxClientCircuitsPending 1024
 # Reduce the timeout for socks client connection to 41 seconds (default 2 minutes), just 1seconds more than CircuitBuildTimeout
 SocksTimeout 41
-# Default Optimistic data
-OptimisticData 1
 # Tor2web mode enabled
 Tor2webMode 1
 # Fetch directory authority immediately, to reduce the impact of Tor process reload
