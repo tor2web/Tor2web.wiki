@@ -19,8 +19,8 @@ EntryNodes noiseexit01a,noiseexit01b,noiseexit01c,noiseexit01d,manning1,manning2
 # Close HS connections that does not works properly
 CloseHSClientCircuitsImmediatelyOnTimeout 1
 CloseHSServiceRendCircuitsImmediatelyOnTimeout 1
-# Don't build new circuit proactively every 10 minutes, but every 2 hours because we need stable and long term lived ones
-NewCircuitPeriod 120
+# Use also circuits that are 2 hours old because we need stable and long term lived ones
+MaxCircuitDirtiness 7200
 # Enable more than just 32 circuits pending, because we have a lot of requests coming
 MaxClientCircuitsPending 1024
 # Reduce the timeout for socks client connection to 41 seconds (default 2 minutes), just 1seconds more than CircuitBuildTimeout
