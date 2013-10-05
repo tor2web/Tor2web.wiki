@@ -15,6 +15,7 @@ Tor2web adopters need a Linux server.
 * [[Configuring Tor2web]]: How to configure a Tor2web node;
 * [[Maintaining a Tor2web node]] - How to maintain and keep running a Tor2web node.
 * [[OpenData]] - OpenData provided by a Tor2web node.
+* [[Performance_Tuning]] - Experimental Performance Tuning for Tor configuration
 
 ### Tor2web - Tor HS owner section
 
