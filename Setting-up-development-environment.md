@@ -15,7 +15,7 @@ Once ```cd path/to/tor2web```, set up a virtualenv called _t2wenv_ and install T
 ```
 $ virtualenv -p python2.7 t2wenv
 $ source t2wenv/bin/activate
-(glenv)$ pip install -r requirements.txt
+(t2wenv)$ pip install -r requirements.txt
 ```
 
 ### Unit testing 
