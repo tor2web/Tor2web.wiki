@@ -49,7 +49,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
 
 On debian:
 
-    apt-get install python-pip
+    sudo apt-get install python-pip
 
 On ubuntu:
 
@@ -65,7 +65,7 @@ Note that this custom Tor build must not be used for anything different from Tor
 
 This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
 
-    vim /etc/apt/sources.list
+    sudo vim /etc/apt/sources.list
     deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
     deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
 
@@ -79,12 +79,12 @@ Now setup tor's apt source pgp keys and download tor's sources:
     cd ~/tor2web-buildenv/debian-packages
     gpg --keyserver keys.gnupg.net --recv 886DDD89
     gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-    apt-get update
-    apt-get install deb.torproject.org-keyring
-    apt-get update
-    apt-get install build-essential fakeroot devscripts
-    apt-get build-dep tor
-    apt-get source tor
+    sudo apt-get update
+    sudo apt-get install deb.torproject.org-keyring
+    sudo apt-get update
+    sudo apt-get install build-essential fakeroot devscripts
+    sudo apt-get build-dep tor
+    sudo apt-get source tor
     cd tor-*
 
 Now we enable Tor2web mode build-time required flags:
@@ -158,11 +158,11 @@ Proper package for the target OS may exist, anyway we recommend to install the u
 
 ## Install Tor2web
 
-    add-apt-repository 'deb http://deb.globaleaks.org/ unstable/'
+    sudo add-apt-repository 'deb http://deb.globaleaks.org/ unstable/'
     gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
     gpg --export 0x24045008 | sudo apt-key add -
-    apt-get update
-    apt-get install tor2web
+    sudo apt-get update
+    sudo apt-get install tor2web
 
 
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
