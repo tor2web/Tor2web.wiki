@@ -7,6 +7,8 @@ Take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.o
 
 Tor2web is part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
+Tor2web is released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
+
 ### Tor2web - adopter section
 
 Tor2web adopters need a Linux server.
