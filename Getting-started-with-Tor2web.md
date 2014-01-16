@@ -44,8 +44,8 @@ This is the future of Tor2web, now in research, described on https://github.com/
     mkdir ~/tor2web-buildenv
     cd ~/tor2web-buildenv
 
-    apt-get update && apt-get upgrade
-    apt-get install python-software-properties wget vim python-dev
+    sudo apt-get update && apt-get upgrade
+    sudo apt-get install python-software-properties wget vim python-dev
 
 On debian:
 
@@ -61,7 +61,7 @@ On ubuntu:
 ## Build Tor with Tor2web mode and some patches
 
 In order to improve Tor2web performance and fix certain specific Tor2web issues it's important to rebuild tor.
-Note that the built Tor client cannot be used for anything else other than Tor2web.
+Note that this custom Tor build must not be used for anything different from Tor2web due to the fact that it does not provide anonymity.
 
 This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
 
@@ -113,11 +113,6 @@ To:
             --sysconfdir=/etc \
             --disable-silent-rules \
             --enable-tor2web-mode
-
-Now apply patch for fixing the issues described on https://github.com/globaleaks/Tor2web-3.0/issues/31
-
-    wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/f6d3dc3d9e0e70f2c553ce254b49630bd98910e9?hp=ca525db02dbb026bda4305881476dada754c3ca3'
-> patch -p1 < patch_hs.patch
 
 Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix test.c error):
 
