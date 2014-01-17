@@ -126,11 +126,14 @@ To:
 
     V(Tor2webMode,                 BOOL,     "1"),
 
-Now build the modified Tor:
+Now build and install the modified Tor:
 
     debuild -rfakeroot -uc -us
     cd ..
     sudo dpkg -i tor*.deb
+
+Mark Tor packages to prevent automatical updates
+    sudo apt-mark hold tor tor-dbg tor-geoipdb
 
 Et voilà, tor it's now ready for Tor2web.
 
