@@ -132,7 +132,8 @@ Now build and install the modified Tor:
     cd ..
     sudo dpkg -i tor*.deb
 
-Mark Tor packages to prevent automatical updates
+Mark Tor packages to prevent automagical updates:
+
     sudo apt-mark hold tor tor-dbg tor-geoipdb
 
 Et voilà, tor it's now ready for Tor2web.
