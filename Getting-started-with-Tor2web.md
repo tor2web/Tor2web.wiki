@@ -168,6 +168,7 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     sudo apt-get update
     sudo apt-get install tor2web
 
+## Configure Tor2web
 
 Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
 As a quick example to create self-signed ones, you can use the following commands:
@@ -198,3 +199,10 @@ Check that tor2web started:
     netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
 
 Now that tor2web is running, please follow the configuration guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
+
+## Setup Tor2web to run automatically
+When all the previous steps are fine and you are confident with the configuration, Tor2web can be configured to start automatically on boot
+
+```
+update-rc.d tor2web defaults # Set Tor2web to automatically start on-boot
+```
