@@ -188,13 +188,14 @@ Create DH seed file (required for PFS enabled DHE SSL ciphers)
     cd /home/tor2web/certs/
     openssl dhparam -out tor2web-dh.pem 2048
 
-## Start Tor2web:
+## Start Tor2web
 
     /etc/init.d/tor2web start
 
-Check that tor2web started:
+## Check Tor2web Status
 
     /etc/init.d/tor2web status
+
     netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
 
 ## Setup Tor2web to run automatically
