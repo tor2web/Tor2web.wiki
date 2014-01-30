@@ -169,8 +169,13 @@ Proper package for the target OS may exist, anyway we recommend to install the u
     sudo apt-get install tor2web
 
 ## Configure Tor2web
+Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
 
-Create and configure tor2web ssl certificates and keys inside Tor2web-3.0/datacerts.
+A skeleton for the configuration file can be found at /etc/tor2web.conf.example.
+To understand how to edit the configuration file please take care of the comments inside of the example file and of the indication on the reference guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
+
+In addition you will need to install and configure tor2web ssl certificates and keys inside /home/tor2web/certs directory.
+
 As a quick example to create self-signed ones, you can use the following commands:
 
     cd /home/tor2web/certs/
@@ -178,18 +183,12 @@ As a quick example to create self-signed ones, you can use the following command
     openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
     openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
 
-
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
     cd /home/tor2web/certs/
     openssl dhparam -out tor2web-dh.pem 2048
 
-Configure the tor2web options inside /etc/tor2web.conf starting from example:
-
-    cp /etc/tor2web.conf.example /etc/tor2web.conf
-    vi /etc/tor2web.conf
-
-Start Tor2web:
+## Start Tor2web:
 
     /etc/init.d/tor2web start
 
@@ -197,8 +196,6 @@ Check that tor2web started:
 
     /etc/init.d/tor2web status
     netstat -natp | grep -e LISTEN | grep -e ':80' -e ':443'
-
-Now that tor2web is running, please follow the configuration guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
 
 ## Setup Tor2web to run automatically
 When all the previous steps are fine and you are confident with the configuration, Tor2web can be configured to start automatically on boot
