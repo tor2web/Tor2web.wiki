@@ -45,7 +45,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
     cd ~/tor2web-buildenv
 
     sudo apt-get update && apt-get upgrade
-    sudo apt-get install python-software-properties wget vim python-dev
+    sudo apt-get install python-software-properties wget vim python-dev build-essentials libffi-dev
 
 On debian:
 
@@ -82,7 +82,7 @@ Now setup tor's apt source pgp keys and download tor's sources:
     sudo apt-get update
     sudo apt-get install deb.torproject.org-keyring
     sudo apt-get update
-    sudo apt-get install build-essential fakeroot devscripts
+    sudo apt-get install fakeroot devscripts
     sudo apt-get build-dep tor
     sudo apt-get source tor
     cd tor-*
