@@ -2,12 +2,11 @@
 
 ### Introduction
 
-Tor2web is a web proxy software that let you access Tor Hidden Services from the Internet under the domain *.tor2web.org (or other you make configure) rather than by using .onion, reachable only from within Tor Darknet.
-Take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.org) for more general information, here follow the technical documentation.
+Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by using a common web browser. 
 
 Tor2web is part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
-Tor2web is released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
+The software is released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
 
 ### Tor2web - adopter section
 
@@ -27,7 +26,7 @@ A Tor Hidden Service owner exposing it's website over TorHS.
 
 ### Code organization - developer section
 
-A developer approaching in Tor2web-3.0, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
+A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
 
 * [[Code Structure]] is the page containing all the python files of the project, and explain their general function;
 * [[Code styling guidelines]]: how to write python code aligned with our standards;
