@@ -8,6 +8,8 @@ Tor2web is part of a larger project ([GlobaLeaks documentation](https://github.c
 
 The software is released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
 
+For more general information, take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.org).
+
 ### Tor2web - adopter section
 
 Tor2web adopters need a Linux server.
