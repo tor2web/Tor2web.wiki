@@ -45,7 +45,7 @@ This is the future of Tor2web, now in research, described on https://github.com/
     cd ~/tor2web-buildenv
 
     sudo apt-get update && apt-get upgrade
-    sudo apt-get install python-software-properties wget vim python-dev build-essential libffi-dev
+    sudo apt-get install python-software-properties python-pip python-dev build-essential wget vim libffi-dev
 
 # Install Tor
 
