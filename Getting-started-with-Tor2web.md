@@ -47,15 +47,6 @@ This is the future of Tor2web, now in research, described on https://github.com/
     sudo apt-get update && apt-get upgrade
     sudo apt-get install python-software-properties wget vim python-dev build-essential libffi-dev
 
-On debian:
-
-    sudo apt-get install python-pip
-
-On ubuntu:
-
-    curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
-    python get-pip.py
-
 # Install Tor
 
 ## Build Tor with Tor2web mode and some patches
