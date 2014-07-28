@@ -129,7 +129,9 @@ Mark Tor packages to prevent automagical updates:
 
 Et voilà, tor it's now ready for Tor2web.
 
-# Install Tor2web
+# Install and configure Tor2web
+
+## Install Tor2web
 
     wget https://raw.githubusercontent.com/globaleaks/Tor2web-3.0/master/scripts/install-ubuntu.sh
     chmod +x install-ubuntu.sh
