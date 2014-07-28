@@ -60,9 +60,9 @@ This build procedure expect to work on an debian or ubuntu system and it's based
     deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
     deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
 
-Apply vim regexp to substitute your distribution (in this example ubuntu precise):
+Apply vim regexp to substitute your distribution (in this example ubuntu trusty):
 
-    :%s/\+DISTRIBUTION+/precise/g  
+    :%s/\+DISTRIBUTION+/trusty/g
 
 Now setup tor's apt source pgp keys and download tor's sources:
 
@@ -131,20 +131,9 @@ Et voilà, tor it's now ready for Tor2web.
 
 # Install Tor2web
 
-## Install Tor2Web Requirements
-To install Tor2web we must before install it's own requirements.
-Proper package for the target OS may exist, anyway we recommend to install the up-to-date version manually.
-
-    wget https://raw.github.com/globaleaks/Tor2web-3.0/master/requirements.txt
-    pip install -r requirements.txt
-
-## Install Tor2web
-
-    sudo add-apt-repository 'deb http://deb.globaleaks.org/ unstable/'
-    gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
-    gpg --export 0x24045008 | sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get install tor2web
+    wget https://raw.githubusercontent.com/globaleaks/Tor2web-3.0/master/scripts/install-ubuntu.sh
+    chmod +x install-ubuntu.sh
+    ./install-ubuntu.sh
 
 ## Configure Tor2web
 Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
