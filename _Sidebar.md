@@ -2,7 +2,7 @@
 
 * [[Glossary]]
 * [[Features]]
-* [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup-guide)
+* [[Setup Guide]]
   * [[Technical Requirements]]
   * [[Installation Guide]]
   * [[Configuration Guide]]
