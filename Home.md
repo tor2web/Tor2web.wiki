@@ -10,7 +10,7 @@ The software is released under Free [Affero GPL License](https://github.com/glob
 
 For more general information, take a look [reference site](http://tor2web.org) or [wiki](http://wiki.tor2web.org).
 
-### Tor2web - adopter section
+### Setup guide
 
 Tor2web adopters need a Linux server.
 
