@@ -1,4 +1,4 @@
-# Tor2web Documentation
+# Tor2web
 
 ### Introduction
 
