@@ -27,9 +27,10 @@ The following sections represent GlobaLeaks documentation:
 
 Tor2web adopters need a Linux server.
 
+* [[Technical Requirements]] to setup a Tor2web node;
 * [[Installation Guide]]: How to install a Tor2web node;
 * [[Configuration Guide]]: How to configure a Tor2web node;
-* [Maiteinence](https://github.com/globaleaks/Tor2web-3.0/wiki/Mainteinance) - How to maintain and keep running a Tor2web node.
+* [Maiteinence Guide](https://github.com/globaleaks/Tor2web-3.0/wiki/Mainteinance) - How to maintain and keep running a Tor2web node
 * [[Advanced Configuration]] - Experimental Performance Tuning for Tor configuration
 
 ### Software development
