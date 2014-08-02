@@ -12,8 +12,8 @@ Tor2web-3.0 is an Open Source software released under Free [Affero GPL License](
 
 For more general information, take a look [reference site](https://www.tor2web.org).
 
-# GlobaLeaks Documentation
-The following sections represent GlobaLeaks documentation:
+# Tor2web Documentation
+The following sections represent Tor2web documentation:
 
 * [[Features]] section provides a description of the features implemented;
 * [[Research]] section documents the ongoing research;
