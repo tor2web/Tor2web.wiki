@@ -8,6 +8,7 @@
   * [[Installation Guide]]
   * [[Configuration Guide]]
   * [[Advanced Configuration]]
+  * [Maintainence Guide](https://github.com/globaleaks/Tor2web-3.0/wiki/Mainteinance)
   * [[Upgrade Guide]]
 * [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-software-development)
 * [[Infrastructure]]
