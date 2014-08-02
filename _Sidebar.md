@@ -2,6 +2,7 @@
 
 * [[Features]]
 * [[Internals]]
+* [[OpenData]]
 * [Setup Guide](https://github.com/globaleaks/Tor2web-3.0/wiki#setup-guide)
   * [[Technical Requirements]]
   * [[Installation Guide]]
