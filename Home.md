@@ -32,12 +32,6 @@ Tor2web adopters need a Linux server.
 * [Maiteinence](https://github.com/globaleaks/Tor2web-3.0/wiki/Mainteinance) - How to maintain and keep running a Tor2web node.
 * [[Advanced Configuration]] - Experimental Performance Tuning for Tor configuration
 
-### Tor2web - Tor HS owner section
-
-A Tor Hidden Service owner exposing it's website over TorHS.
-
-* [[Blocking Access from Tor2web]]: How to block access from user coming from Tor2web.
-
 ### Software development
 
 A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
