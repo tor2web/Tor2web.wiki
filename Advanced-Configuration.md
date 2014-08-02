@@ -1,4 +1,6 @@
-In this page there are a set of configuration tuning tips that could be done on Tor software, by modifying the torrc.
+#Performance tuning
+
+The following is a set of tuning tips that could be done on Tor software, by modifying the torrc.
 
 Please consider them as HIGHLY experimental.
 
