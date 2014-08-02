@@ -51,7 +51,7 @@ If some of the community can help in running servers you donate, please advise o
 
 You can also directly run a server.
 
-We advise that you should introduce yourself to the tor2web-talk mailing list before proposing to run a server, as currently the tor2web network is still based on a volunteer community where the trust issue is a must.
+We advise that you should introduce yourself to the [tor2web-talk mailing list](http://box549.bluehost.com/mailman/listinfo/tor2web-talk_lists.tor2web.org) before proposing to run a server, as currently the tor2web network is still based on a volunteer community where the trust issue is a must.
 
 #### Hack Code
 
