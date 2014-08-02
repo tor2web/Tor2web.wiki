@@ -1,6 +1,6 @@
 ### Contribute to Tor2web
 
-You can contribute in different way:
+You can contribute in different ways:
 
 #### Donate a Server
 
