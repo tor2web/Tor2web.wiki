@@ -58,5 +58,3 @@ We advise that you should introduce yourself to the [tor2web-talk mailing list](
 You can help hack-up the Tor2web 3.0 code by joining a mailing list and introducing yourself. Let's chat on irc to work together!
 
 If you are a Python hacker, we need coding support. We need your help!
-
-Tor2web 3.0 Code is at Github 
