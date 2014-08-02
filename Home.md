@@ -12,6 +12,14 @@ Tor2web-3.0 is an Open Source software released under Free [Affero GPL License](
 
 For more general information, take a look [reference site](https://www.tor2web.org).
 
+# GlobaLeaks Documentation
+The following sections represent GlobaLeaks documentation:
+
+* [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
+* [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#software-development) section documents Tor2web Software development
+* [Infrastructure](https://github.com/globaleaks/Tor2web-3.0/wiki#infrastructure) section describes our own development architecture
+* [Contribute](https://github.com/globaleaks/Tor2web-3.0/wiki#contribute-to-tor2web) section describes how you can contribute to the Tor2web project
+
 ### Setup guide
 
 Tor2web adopters need a Linux server.
