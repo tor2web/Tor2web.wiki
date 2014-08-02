@@ -1,4 +1,8 @@
-Tor2web is now running on six different known domains:
+Main domain infos:
+* Tor2web.org domain and DNS Server from [Virgil Griffith](https://en.wikipedia.org/wiki/Virgil_Griffith)
+* WildCard Certificate sponsored thanks to [Torservers](http://www.torservers.net/) (a new 5 year wildcard SSL digital certificate)
+
+Additionally Tor2web is now running on six different known domains:
 
 * *.Tor2web.org (3 servers)
 * *.Tor2web.fi (1 server)
@@ -8,7 +12,7 @@ Tor2web is now running on six different known domains:
 * *.t2w.pw (1 server)
 * *.tor2web.ae.org (1 server) 
 
-Here you can find a list of all Tor2web servers and basic:
+The following is the list of the known volunteer infrastructure:
 
 * Tor2web Server from AS250.net - IP: 194.150.168.70 (Germany)
 * Tor2web Server from anonymous grantor on OC3 - IP: 65.112.221.20 (USA)
