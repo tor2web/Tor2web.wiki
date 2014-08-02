@@ -10,7 +10,7 @@ The project is now part of a larger project ([GlobaLeaks documentation](https://
 
 The software is released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
 
-For more general information, take a look [reference site](https://tor2web.org) or [wiki](https://wiki.tor2web.org).
+For more general information, take a look [reference site](https://www.tor2web.org).
 
 ### Setup guide
 
@@ -35,3 +35,28 @@ A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, havin
 * [[Code styling guidelines]]: how to write python code aligned with our standards;
 * [[Setting up development environment]]: short explanation of the prerequisite, how setup a test proxy;
 * [[Technology selection]]: description, motivation and documentation behind the framework, languages and third party software used by Tor2web.
+
+### Contribute to Tor2web
+
+You can contribute in different way:
+
+#### Donate a Server
+
+You can donate a server to the tor2web network.
+A yearly contract for a rented server is welcome.
+
+If some of the community can help in running servers you donate, please advise on the mailing list or on Twitter.
+
+####Run a Server
+
+You can also directly run a server.
+
+We advise that you should introduce yourself to the tor2web-talk mailing list before proposing to run a server, as currently the tor2web network is still based on a volunteer community where the trust issue is a must.
+
+#### Hack Code
+
+You can help hack-up the Tor2web 3.0 code by joining a mailing list and introducing yourself. Let's chat on irc to work together!
+
+If you are a Python hacker, we need coding support. We need your help!
+
+Tor2web 3.0 Code is at Github 
