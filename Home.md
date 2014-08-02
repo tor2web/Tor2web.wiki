@@ -15,6 +15,9 @@ For more general information, take a look [reference site](https://www.tor2web.o
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
+* [[Features]] section provides a description of the features implemented
+* [[Research]] section documents the ongoing research
+* [[OpenData]] section documents the open data provided by Tor2web 
 * [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
 * [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#software-development) section documents Tor2web Software development
 * [Infrastructure](https://github.com/globaleaks/Tor2web-3.0/wiki#infrastructure) section describes our own development architecture
