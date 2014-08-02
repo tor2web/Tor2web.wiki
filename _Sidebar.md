@@ -13,6 +13,3 @@
 * [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-software-development)
 * [[Infrastructure]]
 * [Contribute](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-contribute-to-tor2web)
-  * [Donate a Server](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-donate-a-server)
-  * [Run a Server](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-run-a-server)
-  * [Hack Code](https://github.com/globaleaks/Tor2web-3.0/wiki#wiki-hack-code)
