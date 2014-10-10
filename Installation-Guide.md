@@ -117,6 +117,14 @@ To:
 
     V(Tor2webMode,                 BOOL,     "1"),
 
+Apply patch for Tor socks errors (https://trac.torproject.org/projects/tor/ticket/6031):
+
+The patch can be installed as follow:
+
+    wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/f6d3dc3d9e0e70f2c553ce254b49630bd98910e9?hp=ca525db02dbb026bda4305881476dada754c3ca3'
+
+    patch -p1 < patch_hs.patch
+
 Now build and install the modified Tor:
 
     debuild -rfakeroot -uc -us
