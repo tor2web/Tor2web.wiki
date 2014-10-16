@@ -120,9 +120,7 @@ Blocklist elements are not saved locally in clear-text but as md5 hashes.
 
 The hashed blocklist is read from the file "lists/blocklist_hashed.txt".
 The blocklist format is just an md5 of the resource.
-Actually Tor2web permits to filter out:
-* entire HS, i.e BLABLABLA.onion
-* a specific HS page, i.e. BLABLABLA.onion/path/index.hml
+Actually Tor2web permits to filter out entire HSs, i.e.: BLABLABLA.onion
 
 For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blocklist:
 
@@ -131,14 +129,6 @@ For example, to add TorHS url "BLAHBLAHBLAH.onion" to the blocklist:
   a81be903ead77f44a8813c8718154570
 
 Then edit lists/blocklist_hashed.txt and add the string a81be903ead77f44a8813c8718154570 .
-
-For example, to add TorHS url "BLAHBLAHBLAH.onion/path/index.html" to the blocklist:
-
-  echo -e "BLAHBLAHBLAH.onion/path/index.html\c" | md5sum
-
-  3c6de996ed61f5cd69c86deab89e3eef
-
-Then edit lists/blocklist_hashed.txt and add the string 3c6de996ed61f5cd69c86deab89e3eef .
 
 ##### Importing bulk blocklist
 Actually Tor2web permits also to import a cleartext blocklist.
