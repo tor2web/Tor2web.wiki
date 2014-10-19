@@ -146,9 +146,11 @@ This feature let you import a remote blocklist, this probably due to the intenti
 
     # The following configurations parametes permits to enable automatic fetching of blocklists 
     # automatic_blocklist_updates_source = https://ahmia.fi/bannedMD5.txt
+    # automatic_blocklist_updates_mode = MERGE
     # automatic_blocklist_updates_refresh = 600
 
 The source parameter must contained an url.
+The mode parameter must contain MERGE if you want local list to be merged with remote one, REPLACE if you want local list to be replaced with remote one.
 The refresh parameter must contain a integer expressing an interval in seconds.
 
 #### TRANSLATION MODE
@@ -161,6 +163,11 @@ The following is an example where antani.gov/url is translated to kpvz7ki2v5agwt
 
     mode = TRANSLATION
     onion = kpvz7ki2v5agwt35.onion
+
+In translation mode Tor2web reads also a file /home/tor2web/lists/hosts_map.txt where you can put host mapping in the following format:
+
+    name1.tor2web.org po47k4agopleagki.onion
+    name2.tor2web.org kpvz7ki2v5agwt35.onion
 
 #### WHITELIST MODE
 In WHITELIST MODE Tor2web allows access only to configured Hidden Services and urls.
