@@ -163,7 +163,7 @@ As a quick example to create self-signed ones, you can use the following command
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
     cd /home/tor2web/certs/
-    openssl dhparam -out tor2web-dh.pem 4096
+    openssl dhparam -out tor2web-dh.pem 2048
 
 ## Start Tor2web
 
