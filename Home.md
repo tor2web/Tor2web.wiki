@@ -10,6 +10,8 @@ The project is now part of a larger project ([GlobaLeaks documentation](https://
 
 Tor2web-3.0 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
 
+To discuss with developers and tor2web operators join the [Tor2web-Talk](http://lists.tor2web.org/mailman/listinfo/tor2web-talk) mailing list.
+
 For more general information, take a look [reference site](https://www.tor2web.org).
 
 # Tor2web Documentation
