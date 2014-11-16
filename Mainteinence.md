@@ -29,4 +29,4 @@ Remember that your digital certificate have an expiry time, so remember to renew
 To do so, write an entry to a calendar reminder system to advice you at least 1 month in advance that the node is going to expire.
 
 # Keep connected with Tor2web community
-Always stay in touch with the Tor2web community by subscribing to the [Tor2web-talk](http://box549.bluehost.com/mailman/listinfo/tor2web-talk_lists.tor2web.org) public mailing list and ask to get on Tor2web operator mailing lists to exchange ideas and opinions on node operations.
+Always stay in touch with the Tor2web community by subscribing to the [Tor2web-talk](http://lists.tor2web.org/mailman/listinfo/tor2web-talk) public mailing list and ask to get on Tor2web operator mailing lists to exchange ideas and opinions on node operations.
