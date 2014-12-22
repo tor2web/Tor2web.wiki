@@ -1,5 +1,5 @@
 # Intro
-This guide will provide you the basic procedure to startup
+This guide will provide you the basic procedure to setup Tor2web
 
 # Requirements
 The requirements to setup a Tor2web 3.0 node are as follow:
