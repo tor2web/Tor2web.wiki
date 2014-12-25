@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by using a common web browser. 
+Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by mean of a common web browser. 
 
 Tor2web started as a concept by [Aaron Swartz](https://en.wikipedia.org/wiki/Aaron_Swartz) that has been initially implemented as a stateless apache reverse proxy module available on [github](https://github.com/aaronsw/tor2web).
 
