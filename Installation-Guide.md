@@ -141,9 +141,9 @@ Et voilà, tor it's now ready for Tor2web.
 
 ## Install Tor2web
 
-    wget https://raw.githubusercontent.com/globaleaks/Tor2web-3.0/master/scripts/install-ubuntu.sh
-    chmod +x install-ubuntu.sh
-    ./install-ubuntu.sh
+    wget https://raw.githubusercontent.com/globaleaks/Tor2web-3.0/master/scripts/install.sh
+    chmod +x install.sh
+    ./install.sh
 
 ## Configure Tor2web
 Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
