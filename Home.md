@@ -20,10 +20,12 @@ The following sections represent Tor2web documentation:
 * [[Features]] section provides a description of the features implemented;
 * [[Research]] section documents the ongoing research;
 * [[OpenData]] section documents the open data provided by Tor2web.
+* [Extra Features](https://github.com/globaleaks/Tor2web-3.0/wiki#extra_features) section describe extra features such as Tor Browser Download and TorCheck;
 * [Setup Guide](https://github.com/globaleaks/Tor2web-3.0/wiki#setup_guide) section provides setup guidelines;
 * [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#software-development) section documents Tor2web Software development;
 * [Infrastructure](https://github.com/globaleaks/Tor2web-3.0/wiki#infrastructure) section describes our own development architecture;
 * [Contribute](https://github.com/globaleaks/Tor2web-3.0/wiki#contribute-to-tor2web) section describes how you can contribute to the Tor2web project.
+
 
 ### Setup guide
 
@@ -43,6 +45,10 @@ A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, havin
 * [[Code styling guidelines]]: how to write python code aligned with our standards;
 * [[Setting up development environment]]: short explanation of the prerequisite, how setup a test proxy;
 * [[Technology selection]]: description, motivation and documentation behind the framework, languages and third party software used by Tor2web.
+
+### Extra Features
+
+ 
 
 ### Contribute to Tor2web
 
