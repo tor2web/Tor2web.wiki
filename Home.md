@@ -48,7 +48,9 @@ A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, havin
 
 ### Extra Features
 
- 
+Tor2web do provide extra facilities such as:
+* [[GetTor]] to download Tor Browser in an automatic way from a single url
+* [[CheckTor]] to easily check from a third party site if you're on Tor or not with a simple JS script
 
 ### Contribute to Tor2web
 
