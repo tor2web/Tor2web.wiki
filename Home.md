@@ -8,7 +8,7 @@ Tor2web started as a concept by [Aaron Swartz](https://en.wikipedia.org/wiki/Aar
 
 The project is now part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
-Tor2web-3.0 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
+Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
 
 To discuss with developers and tor2web operators join the [Tor2web-Talk](http://lists.tor2web.org/mailman/listinfo/tor2web-talk) mailing list.
 
