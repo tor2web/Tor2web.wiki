@@ -5,7 +5,9 @@ This facility is implemented under the name ```CheckTor for Tor2web```, followin
 CheckTor for Tor2web match if a user it's on Tor or not, looking at it's ```source IP address``` or trough the ```X-Forwarded-For HTTP header``` (if available because deployed behind a reverse-proxy), matching it via the [Onionoo](http://onionoo.torproject.org) web service.
 
 CheckTor for Tor2web signal to the Web Client if the user is running Tor or not by using two different methods:
-* An HTTP Header ```X-Check-Tor``` with True/False value in ALL HTTP Response by Tor2web
+
+* An HTTP Header ```X-Check-Tor``` with True/False value in all HTTP Response by Tor2web
+
 * An HTTP Response under ```/checktor``` URI that's compatible with official CheckTor resource https://check.torproject.org/api/ip 
 
 The HTTP Response under ```/checktor``` enable inclusion by third party website, explicitly allowing Cross Site [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) headers.
