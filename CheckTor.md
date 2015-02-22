@@ -22,8 +22,8 @@ The CheckTor JS can be integrated in 3 different way with public or private Tor2
 
 * embedded CheckTor JS into your website HTML code, loading a local ```/checktor``` service (proxed trough apache/nginx reverse-proxying, to avoid leaking your users IP address to CheckTor for Tor2web service, using X-Forwarded-For)
 
-TODO: Document how to use the JS
- ```<script> TODO`` by then using the function ```RedirectTor()```
-
+TODO: Instruction on how to include the script, how to use the script.
 
 The tickets implementing checktor are [221](https://github.com/globaleaks/Tor2web-3.0/issues/221) and [209](https://github.com/globaleaks/Tor2web-3.0/issues/209)
+
+
