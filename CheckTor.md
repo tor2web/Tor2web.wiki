@@ -1,0 +1,22 @@
+Tor2web does provide a technical facility to enable third party website, to verify if a user is connecting over Tor or not.
+
+This facility is implemented under the name "CheckTor for Tor2web", following the example of the official [CheckTor](https://checktor.torproject.org) extension of Tor Project.
+
+CheckTor verify the IP address of connecting user, directly or trough the X-Forwarded-For HTTP header (if available because deployed behind a reverse-proxy), matching it via the [Onionoo](http://onionoo.torproject.org) web service, to understand if it's a Tor user or not.
+
+CheckTor for Tor2web signal to the Web Client if the user is running Tor or not by using two different methods:
+* An HTTP Header ```X-Check-Tor``` with True/False value in ALL HTTP Response by Tor2web
+* An HTTP Response under ```/checktor``` URI that's compatible with official CheckTor resource https://check.torproject.org/api/ip 
+
+The HTTP Response under ```/checktor``` enable inclusion by third party website, explicitly allowing Cross Site [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) headers.
+
+CheckTor for Tor2web provide a very simple CheckTor Javascript file for use by third party websites that used to be published on the Internet AND on the Tor Hidden Service .onion, facilitating detection of Tor users and automatic redirection to the corresponding .onion .
+
+The CheckTor JS can be integrated in 3 different way with public or private Tor2web servers:
+- included directly from a remote Tor2web resource, loading a remote /checktor service
+- embedded CheckTor JS into your website HTML code, loading a remote /checktor service
+- embedded CheckTor JS into your website HTML code, loading a local /checktor service (proxed trough apache/nginx reverse-proxying, to avoid leaking your users IP address to CheckTor for Tor2web service, using X-Forwarded-For)
+
+Example use cases are as follow:
+ ```<script> TODO`` by then using the function ```RedirectTor()```
+
