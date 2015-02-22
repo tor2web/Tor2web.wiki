@@ -10,14 +10,16 @@ CheckTor for Tor2web signal to the Web Client if the user is running Tor or not 
 
 The HTTP Response under ```/checktor``` enable inclusion by third party website, explicitly allowing Cross Site [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) headers.
 
-CheckTor for Tor2web provide a very simple CheckTor Javascript file for use by third party websites that used to be published on the Internet AND on the Tor Hidden Service .onion, facilitating detection of Tor users and automatic redirection to the corresponding .onion .
-
+CheckTor for Tor2web provide a very simple ```CheckTor Javascript``` file for use by third party websites that used to be published on the Internet AND on the Tor Hidden Service .onion, facilitating detection of Tor users and automatic redirection to the corresponding .onion .
 
 The CheckTor JS can be integrated in 3 different way with public or private Tor2web servers:
-- included script resource from a remote Tor2web, loading a remote ```/checktor``` service
-- embedded CheckTor JS into your website HTML code, loading a remote ```/checktor``` service
-- embedded CheckTor JS into your website HTML code, loading a local ```/checktor``` service (proxed trough apache/nginx reverse-proxying, to avoid leaking your users IP address to CheckTor for Tor2web service, using X-Forwarded-For)
 
-Example use cases are as follow:
+* included script resource from a remote Tor2web, loading a remote ```/checktor``` service
+
+* embedded CheckTor JS into your website HTML code, loading a remote ```/checktor``` service
+
+* embedded CheckTor JS into your website HTML code, loading a local ```/checktor``` service (proxed trough apache/nginx reverse-proxying, to avoid leaking your users IP address to CheckTor for Tor2web service, using X-Forwarded-For)
+
+TODO: Document how to use the JS
  ```<script> TODO`` by then using the function ```RedirectTor()```
 
