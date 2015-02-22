@@ -25,3 +25,5 @@ The CheckTor JS can be integrated in 3 different way with public or private Tor2
 TODO: Document how to use the JS
  ```<script> TODO`` by then using the function ```RedirectTor()```
 
+
+The tickets implementing checktor are [221](https://github.com/globaleaks/Tor2web-3.0/issues/221) and [209](https://github.com/globaleaks/Tor2web-3.0/issues/209)
