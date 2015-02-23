@@ -1,10 +1,19 @@
-TODO: Introduction (with thanks to Amnesty)
+# Introduction
+Tor2web implements a GetTor in order to simplify the user adoption of the Tor Browser Bundle (TBB) to the maximum.
+Thanks to the feature, to the user requesting a special URL, Tor2web provides automagically a TBB for the user Operatin System and already localized in the user language detected.
+The feature has been build thanks to discussions with Amnesty International that supported the research on this field.
 
-TODO: How to use it
+# How to use it
+In order to use the feature a user has simply to click on a link to a Tor2web instance at the /gettor url, e.g.: https://demo.globaleaks.org/gettor
 
-TODO: Requirements
+# Requirements
+In order to be activate the Tor2web instance should have enabled GetTor by config:
 
-TODO: Acknowledgement
-Tor2web GeTor has been done in cooperation with [ilv](https://github.com/ilv/gettor) working on the Tor Project's [GeTor](https://www.torproject.org/projects/gettor.html) that have a broader goal to distribute Tor Browser trough different media (e.g, Dropbox, Twitter, etc).
+    disable_gettor = False
 
-The ticket implementing GetTor is [168](https://github.com/globaleaks/Tor2web-3.0/issues/168) and [202](https://github.com/globaleaks/Tor2web-3.0/issues/202)
+by default each Tor2web instance enable the feature if not explicitly disabled.
+
+# Acknowledgements
+Tor2web GetTor has been done in cooperation with [ilv](https://github.com/ilv/gettor) working on the Tor Project's [GetTor](https://www.torproject.org/projects/gettor.html) that have a broader goal to distribute Tor Browser trough different media (e.g, Dropbox, Twitter, etc).
+
+The ticket implementing GettTor is [168](https://github.com/globaleaks/Tor2web-3.0/issues/168) and [202](https://github.com/globaleaks/Tor2web-3.0/issues/202)
