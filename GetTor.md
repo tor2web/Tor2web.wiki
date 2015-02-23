@@ -1,6 +1,6 @@
 # Introduction
 Tor2web implements a GetTor in order to simplify the user adoption of the Tor Browser Bundle (TBB) to the maximum.
-Thanks to the feature, to the user requesting a special URL, Tor2web provides automagically a TBB for the user Operatin System and already localized in the user language detected.
+Thanks to the feature, to the user requesting a special URL, Tor2web provides automagically a TBB for the user Operating System and already localized in the user language detected.
 The feature has been build thanks to discussions with Amnesty International that supported the research on this field.
 
 # How to use it
