@@ -16,4 +16,4 @@ by default each Tor2web instance enable the feature if not explicitly disabled.
 # Acknowledgements
 Tor2web GetTor has been done in cooperation with [ilv](https://github.com/ilv/gettor) working on the Tor Project's [GetTor](https://www.torproject.org/projects/gettor.html) that have a broader goal to distribute Tor Browser trough different media (e.g, Dropbox, Twitter, etc).
 
-The ticket implementing GettTor is [168](https://github.com/globaleaks/Tor2web-3.0/issues/168) and [202](https://github.com/globaleaks/Tor2web-3.0/issues/202)
+The ticket implementing GettTor is [168](https://github.com/globaleaks/Tor2web/issues/168) and [202](https://github.com/globaleaks/Tor2web/issues/202)
