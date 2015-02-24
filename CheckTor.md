@@ -24,4 +24,4 @@ The CheckTor JS can be integrated in 3 different way with public or private Tor2
 
 TODO: Instruction on how to include the script, how to use the script.
 
-The tickets implementing checktor are [221](https://github.com/globaleaks/Tor2web-3.0/issues/221) and [209](https://github.com/globaleaks/Tor2web-3.0/issues/209)
+The tickets implementing checktor are [221](https://github.com/globaleaks/Tor2web/issues/221) and [209](https://github.com/globaleaks/Tor2web/issues/209)
