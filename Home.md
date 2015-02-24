@@ -8,7 +8,7 @@ Tor2web started as a concept by [Aaron Swartz](https://en.wikipedia.org/wiki/Aar
 
 The project is now part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
-Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web-3.0/blob/master/LICENSE).
+Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web/blob/master/LICENSE).
 
 To discuss with developers and tor2web operators join the [Tor2web-Talk](https://lists.ghserv.net/mailman/listinfo/tor2web-talk) mailing list (Thanks [GreenHost](http://www.greenhost.nl) for hosting it).
 
@@ -20,11 +20,11 @@ The following sections represent Tor2web documentation:
 * [[Features]] section provides a description of the features implemented;
 * [[Research]] section documents the ongoing research;
 * [[OpenData]] section documents the open data provided by Tor2web.
-* [Extra Features](https://github.com/globaleaks/Tor2web-3.0/wiki#extra-features) section describe "Tor Browser Download" and "TorCheck" Tor2web facilities;
-* [Setup Guide](https://github.com/globaleaks/Tor2web-3.0/wiki#setup_guide) section provides setup guidelines;
-* [Software Development](https://github.com/globaleaks/Tor2web-3.0/wiki#software-development) section documents Tor2web Software development;
-* [Infrastructure](https://github.com/globaleaks/Tor2web-3.0/wiki#infrastructure) section describes our own development architecture;
-* [Contribute](https://github.com/globaleaks/Tor2web-3.0/wiki#contribute-to-tor2web) section describes how you can contribute to the Tor2web project.
+* [Extra Features](https://github.com/globaleaks/Tor2web/wiki#extra-features) section describe "Tor Browser Download" and "TorCheck" Tor2web facilities;
+* [Setup Guide](https://github.com/globaleaks/Tor2web/wiki#setup_guide) section provides setup guidelines;
+* [Software Development](https://github.com/globaleaks/Tor2web/wiki#software-development) section documents Tor2web Software development;
+* [Infrastructure](https://github.com/globaleaks/Tor2web/wiki#infrastructure) section describes our own development architecture;
+* [Contribute](https://github.com/globaleaks/Tor2web/wiki#contribute-to-tor2web) section describes how you can contribute to the Tor2web project.
 
 
 ### Setup guide
@@ -34,12 +34,12 @@ Tor2web adopters need a Linux server.
 * [[Technical Requirements]] to setup a Tor2web node;
 * [[Installation Guide]]: How to install a Tor2web node;
 * [[Configuration Guide]]: How to configure a Tor2web node;
-* [Maiteinence Guide](https://github.com/globaleaks/Tor2web-3.0/wiki/Mainteinance) - How to maintain and keep running a Tor2web node;
+* [Maiteinence Guide](https://github.com/globaleaks/Tor2web/wiki/Mainteinance) - How to maintain and keep running a Tor2web node;
 * [[Advanced Configuration]] - Experimental Performance Tuning for Tor configuration.
 
 ### Software development
 
-A developer approaching to Tor2web-3.0, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
+A developer approaching to Tor2web, needs to be skilled in Python 2.7, having a good knowledge of web communication, Tor networking and Twisted framework.
 
 * [[Code Structure]] is the page containing all the python files of the project, and explain their general function;
 * [[Code styling guidelines]]: how to write python code aligned with our standards;
@@ -54,4 +54,4 @@ Tor2web do provide extra facilities such as:
 
 ### Contribute to Tor2web
 
-[You can contribute in different ways](https://github.com/globaleaks/Tor2web-3.0/wiki/Contribute-to-the-project).
+[You can contribute in different ways](https://github.com/globaleaks/Tor2web/wiki/Contribute-to-the-project).
