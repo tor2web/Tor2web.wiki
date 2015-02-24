@@ -2,7 +2,7 @@
 This guide will provide you the basic procedure to setup Tor2web
 
 # Requirements
-The requirements to setup a Tor2web 3.0 node are as follow:
+The requirements to setup a Tor2web node are as follow:
 * A Domain Name (you can use your own)
 * DNS Servers
 * Wildcard digital certificate
@@ -15,7 +15,7 @@ Describe different way to implement Tor2web architectures.
 ### One domain/certificate, one node
 This is the simpler situation and it was the very early model of Tor2web 1.0 based on Apache+Privoxy hack.
 
-It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web-3.0/issues/33 and https://github.com/globaleaks/Tor2web-3.0/issues/24 ) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
+It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web/issues/33 and https://github.com/globaleaks/Tor2web/issues/24 ) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
 
 ### One domain/certificate, many nodes
 The first and early Tor2web architecture is distributed on the basis of DNS.
@@ -33,7 +33,7 @@ This architectural model it's still not implemented within Tor2web software but 
 
 With this architecture there are many Tor2web administrators using multiple domains, multiple servers and multiple digital certificates. 
 All the cluster of servers around a domain/certificate couple, are aware of the other clusters and distribute the load across various networks.
-This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web-3.0/issues/24 
+This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web/issues/24 
 
 # Operating system
 
@@ -147,7 +147,7 @@ Et voilà, tor it's now ready for Tor2web.
 Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
 
 A skeleton for the configuration file can be found at /etc/tor2web.conf.example.
-To understand how to edit the configuration file please take care of the comments inside of the example file and of the indication on the reference guide available here https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-tor2web
+To understand how to edit the configuration file please take care of the comments inside of the example file and of the indication on the reference guide available here https://github.com/globaleaks/Tor2web/wiki/Configuring-tor2web
 
 In addition you will need to install and configure tor2web ssl certificates and keys inside /home/tor2web/certs directory.
 
