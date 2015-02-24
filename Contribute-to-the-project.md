@@ -6,7 +6,7 @@ You can contribute in different ways:
 
 You can donate a server to the tor2web network.
 
-The [technical requirementes](https://github.com/globaleaks/Tor2web-3.0/wiki/Technical-Requirements) for the server are very limited!
+The [technical requirementes](https://github.com/globaleaks/Tor2web/wiki/Technical-Requirements) for the server are very limited!
 
 A yearly contract for a rented server is welcome.
 
