@@ -64,12 +64,12 @@ Tor2web must connect, to forward requests to Tor Hidden Services, to a Tor socks
     socksport = 9050
 
 # Setup Built-in SSL
-With Tor2web 3.0 Tor2web now run with SSL built-in with no need of using NGINX or Apache like in previous versions of the software.
+With Tor2web Tor2web now run with SSL built-in with no need of using NGINX or Apache like in previous versions of the software.
 
 In order to setup SSL:
 * The key file must be provided in PEM format
 * The certificate file must be provided in PEM format, including it's intermediate certificate
-* The DH seed (for PFS ciphers) must be generated and provided accordingly to the [Getting Started Guide instruction](https://github.com/globaleaks/Tor2web-3.0/wiki/Getting-started-with-tor2web)
+* The DH seed (for PFS ciphers) must be generated and provided accordingly to the [Getting Started Guide instruction](https://github.com/globaleaks/Tor2web/wiki/Getting-started-with-tor2web)
 * The ciphers must be configured to work only with PFS enabled ciphers (default).
 
 # SSL configuration
