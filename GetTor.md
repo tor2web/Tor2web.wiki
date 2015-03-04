@@ -16,7 +16,11 @@ That simple.
 
 # How does it work
 
-When a user requests the special GetTor URL, Tor2web will detect the user's operating system and language, and it will automagically provide the Tor Browser according to that information. This feature works for users running Windows, Mac OS X, Android and iOS. In the case of the latter two, the user will be redirected to the corresponding app stores to download Orbot and Onion Browser respectively. In any other case, an error message will be shown to the user, explaining where else to download Tor Browser.
+When a user requests the special GetTor URL, Tor2web will detect the user's operating system and language, and it will automagically provide the Tor Browser according to that information. 
+
+This feature works for users running Windows, Mac OS X, Android and iOS. In the case of the latter two, the user will be redirected to the corresponding app stores to download Orbot (Android) and Onion Browser (iOS) respectively. 
+
+In any other case, an error message will be shown to the user, explaining where else to download Tor Browser.
 
 # Requirements
 
