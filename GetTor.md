@@ -24,14 +24,13 @@ This feature works for users running Windows, Mac OS X, Android and iOS. In the 
 In any other case, an error message will be shown to the user, explaining where else to download Tor Browser.
 
 Those are the functional specifications:
-```
-This ticket is to provide Tor Browser Bundle download file from Tor2web static URL, such as /GetTor .
+  This ticket is to provide Tor Browser Bundle download file from Tor2web static URL, such as /GetTor .
 
-Nowdays downloading Tor is problematic, either in terms of usability, either in terms of accessibility of torproject.org from countries that apply censorship.
+  Nowdays downloading Tor is problematic, either in terms of usability, either in terms of accessibility of torproject.org from countries that apply censorship.
 
-For that purpose we are going to implement the GetTor functionality on Tor2web, that will directly serve the latest stable TorBrowserBundle for the user language.
+  For that purpose we are going to implement the GetTor functionality on Tor2web, that will directly serve the latest stable TorBrowserBundle for the user language.
 
-The TorBrowser will be served only for Windows and Mac OS X, where Desktop users are.
+  The TorBrowser will be served only for Windows and Mac OS X, where Desktop users are.
 
 If the user language is not available from the ones supported by Tor, it shall default to English.
 
