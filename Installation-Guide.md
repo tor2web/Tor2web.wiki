@@ -141,7 +141,9 @@ Et voilà, tor it's now ready for Tor2web.
 
 ## Install Tor2web
 
-    curl https://deb.globaleaks.org/install-tor2web.sh | sh
+    wget https://deb.globaleaks.org/install-tor2web.sh
+    chmod +x install-tor2web.sh
+    ./install-tor2web.sh
 
 ## Configure Tor2web
 Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
