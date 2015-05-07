@@ -1,1 +1,1 @@
-Copyright 2011-2014 [Hermes Center for Transparency and Digital Human Rights](http://www.logioshermes.org)
+2011-2015, [Hermes Center for Transparency and Digital Human Rights](http://www.logioshermes.org). All rights reversed.
