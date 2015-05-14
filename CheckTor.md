@@ -22,6 +22,11 @@ The CheckTor JS can be integrated in 3 different way with public or private Tor2
 
 * embedded CheckTor JS into your website HTML code, loading a local ```/checktor``` service (proxed trough apache/nginx reverse-proxying, to avoid leaking your users IP address to CheckTor for Tor2web service, using X-Forwarded-For)
 
-TODO: Instruction on how to include the script, how to use the script.
+If you wish to use CheckTor to handle automatic redirection of Tor users to your corresponding .onion site, then you can download the [CheckTor Javascript](https://raw.githubusercontent.com/globaleaks/Tor2web/master/misc/checktor.js), include it in your website and configure as follow:
+**redirectIfOnTor("http://YOURDOTOWNIN.onion","https://antani.tor2web.org/checktor")**
+
+This will query the URLs of public Tor2web.org servers https://antani.tor2web.org/checktor and redirect the user to http://YOURDOTOWNIN.onion if it's coming from Tor.
+
+Feel free to use that javascript file as example to implement other logics in your website JS code. 
 
 The tickets implementing checktor are [221](https://github.com/globaleaks/Tor2web/issues/221) and [209](https://github.com/globaleaks/Tor2web/issues/209)
