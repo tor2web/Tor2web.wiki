@@ -8,7 +8,7 @@ Tor2web started as a concept by [Aaron Swartz](https://en.wikipedia.org/wiki/Aar
 
 The project is now part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
-Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web/blob/master/LICENSE).
+Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web/blob/master/LICENSE) based on Python Twisted, Debian Packaged, with a mid-to-long term goal to become an Anonymous Content Delivery Network
 
 To discuss with developers and tor2web operators join the [Tor2web-Talk@lists.tor2web.org](https://lists.ghserv.net/mailman/listinfo/tor2web-talk) mailing list (Thanks [GreenHost](http://www.greenhost.nl) for hosting it) or join IRC chat on [irc.oftc.net channel #tor2web](https://irc.lc/OFTC/tor2web/T2W_github_user) .
 
