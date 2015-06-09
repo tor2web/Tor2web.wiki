@@ -14,6 +14,12 @@ To discuss with developers and tor2web operators join the [Tor2web-Talk](https:/
 
 For more general information, take a look [reference site](https://www.tor2web.org).
 
+# Donate
+To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
+
+[![Bitcoin](https://bitpay.com/img/donate-button-sm.png)](https://tor2web.org/bitcoin.html) [![PayPal](https://www.paypalobjects.com/en_US/i/btn/x-click-butcc-donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id= 22CAHH6GRRCTC) [![Subscription](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://tor2web.org/paypal.html) [![Flattr](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=GlobaLeaks&url=https://github.com/globaleaks/globaleaks&title=GlobaLeaks&language=en&tags=github&category=software)
+
+
 # Tor2web Documentation
 The following sections represent Tor2web documentation:
 
