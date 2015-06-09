@@ -10,7 +10,7 @@ The project is now part of a larger project ([GlobaLeaks documentation](https://
 
 Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web/blob/master/LICENSE).
 
-To discuss with developers and tor2web operators join the [Tor2web-Talk](https://lists.ghserv.net/mailman/listinfo/tor2web-talk) mailing list (Thanks [GreenHost](http://www.greenhost.nl) for hosting it) or join IRC chat on [irc.oftc.net channel #tor2web](https://irc.lc/OFTC/tor2web/T2W_github_user) .
+To discuss with developers and tor2web operators join the [Tor2web-Talk@lists.tor2web.org](https://lists.ghserv.net/mailman/listinfo/tor2web-talk) mailing list (Thanks [GreenHost](http://www.greenhost.nl) for hosting it) or join IRC chat on [irc.oftc.net channel #tor2web](https://irc.lc/OFTC/tor2web/T2W_github_user) .
 
 If you need to contact us privately to propose Tor2web specific projects, to involve us as Hermes Center, please do [Contact Us Directly](http://logioshermes.org/home/about-mission/).
 
