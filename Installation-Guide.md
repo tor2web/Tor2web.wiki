@@ -151,7 +151,7 @@ Now that Tor2web is installed you need to configure it by creating a conf file a
 A skeleton for the configuration file can be found at /etc/tor2web.conf.example.
 To understand how to edit the configuration file please take care of the comments inside of the example file and of the indication on the reference guide available here https://github.com/globaleaks/Tor2web/wiki/Configuring-tor2web
 
-In addition you will need to install and configure tor2web ssl certificates and keys inside /home/tor2web/certs directory.
+In addition you will need to install and configure tor2web ssl certificates, intermediate certificates and keys inside /home/tor2web/certs directory.
 
 As a quick example to create self-signed ones, you can use the following commands:
 
@@ -159,6 +159,13 @@ As a quick example to create self-signed ones, you can use the following command
     openssl genrsa -out tor2web-key.pem 4096
     openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
     openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
+
+The configuration directive to setup the TLS/SSL certificates are the following:
+    # ssl_key = /home/tor2web/certs/tor2web-key.pem
+    # ssl_cert = /home/tor2web/certs/tor2web-cert.pem
+    # ssl_intermediate = /home/tor2web/certs/tor2web-intermediate.pem
+
+Please, be sure to load the SSL/TLS intermediate certificate given by your CA, or many browser will gives our bad security warning when connecting.
 
 Create DH seed file (required for PFS enabled DHE SSL ciphers)
 
