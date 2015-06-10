@@ -161,9 +161,10 @@ As a quick example to create self-signed ones, you can use the following command
     openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
 
 The configuration directive to setup the TLS/SSL certificates are the following:
-    # ssl_key = /home/tor2web/certs/tor2web-key.pem
-    # ssl_cert = /home/tor2web/certs/tor2web-cert.pem
-    # ssl_intermediate = /home/tor2web/certs/tor2web-intermediate.pem
+
+    ssl_key = /home/tor2web/certs/tor2web-key.pem
+    ssl_cert = /home/tor2web/certs/tor2web-cert.pem
+    ssl_intermediate = /home/tor2web/certs/tor2web-intermediate.pem
 
 Please, be sure to load the SSL/TLS intermediate certificate given by your CA, or many browser will gives our bad security warning when connecting.
 
