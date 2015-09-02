@@ -160,7 +160,7 @@ As a quick example to create self-signed ones, you can use the following command
     cd /home/tor2web/certs/
     openssl genrsa -out tor2web-key.pem 4096
     openssl req -new -key tor2web-key.pem -out tor2web-csr.pem
-    openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-intermediate.pem
+    openssl x509 -req -days 365 -in tor2web-csr.pem -signkey tor2web-key.pem -out tor2web-cert.pem
 
 The configuration directive to setup the TLS/SSL certificates are the following:
 
