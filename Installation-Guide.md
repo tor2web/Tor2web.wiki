@@ -91,7 +91,8 @@ Change:
             --infodir=\$${prefix}/share/info \
             --localstatedir=/var \
             --sysconfdir=/etc \
-            --disable-silent-rules
+            --disable-silent-rules \
+            --enable-gcc-warnings-advisory
 
 To:
 
@@ -103,6 +104,7 @@ To:
             --localstatedir=/var \
             --sysconfdir=/etc \
             --disable-silent-rules \
+            --enable-gcc-warnings-advisory \
             --enable-tor2web-mode
 
 Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix test.c error):
