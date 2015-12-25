@@ -226,4 +226,4 @@ To do so, it download from oonionoo the databases of Tor Exit Node once every X 
 By default Tor2web shows alternative domains and links in the banner included in proxified pages.
 The list of alternative domains to show if configurable.
 
-    mirror = [tor2web.org, tor2web.fi, tor2web.blutmagie.de, onion.sh, onion.to]
+    mirror = [tor2web.org, onion.to]
