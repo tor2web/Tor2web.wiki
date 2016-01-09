@@ -48,6 +48,7 @@ Tor2web adopters need a Linux server.
 * [[Configuration Guide]]: How to configure a Tor2web node;
 * [Maintenance Guide](https://github.com/globaleaks/Tor2web/wiki/Mainteinance) - How to maintain and keep running a Tor2web node;
 * [[Advanced Configuration]] - Experimental Performance Tuning for Tor configuration.
+* [[Debugging]] - How to debug problem with startup of Tor2web under Linux
 
 ### Software development
 
