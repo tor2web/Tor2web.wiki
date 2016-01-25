@@ -25,6 +25,9 @@ To support GlobaLeaks Project you can help us with donations that will goes enti
 
 [Help us](http://logioshermes.org/home/about-mission/support-us/) by sending us a small donation!
 
+# Contribute to Tor2web
+
+[You can contribute in different ways](https://github.com/globaleaks/Tor2web/blob/master/CONTRIBUTING.md).
 
 # Tor2web Documentation
 The following sections represent Tor2web documentation:
@@ -36,8 +39,6 @@ The following sections represent Tor2web documentation:
 * [Setup Guide](https://github.com/globaleaks/Tor2web/wiki#setup_guide) section provides setup guidelines;
 * [Software Development](https://github.com/globaleaks/Tor2web/wiki#software-development) section documents Tor2web Software development;
 * [Infrastructure](https://github.com/globaleaks/Tor2web/wiki#infrastructure) section describes our own development architecture;
-* [Contribute](https://github.com/globaleaks/Tor2web/wiki#contribute-to-tor2web) section describes how you can contribute to the Tor2web project.
-
 
 ### Setup guide
 
@@ -64,7 +65,3 @@ A developer approaching to Tor2web, needs to be skilled in Python 2.7, having a 
 Tor2web do provide extra facilities such as:
 * [[GetTor]] to download Tor Browser in an automatic way from a single url
 * [[CheckTor]] to easily check from a third party site if you're on Tor or not with a simple JS script
-
-### Contribute to Tor2web
-
-[You can contribute in different ways](https://github.com/globaleaks/Tor2web/blob/master/CONTRIBUTING.md).
