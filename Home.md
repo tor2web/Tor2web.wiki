@@ -67,4 +67,4 @@ Tor2web do provide extra facilities such as:
 
 ### Contribute to Tor2web
 
-[You can contribute in different ways](https://github.com/globaleaks/Tor2web/wiki/Contribute-to-the-project).
+[You can contribute in different ways](https://github.com/globaleaks/Tor2web/blob/master/CONTRIBUTING.md).
