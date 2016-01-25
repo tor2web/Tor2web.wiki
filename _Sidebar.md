@@ -15,4 +15,4 @@
   * [[GetTor]]
   * [[CheckTor]]
 * [[Infrastructure]]
-* [Contribute](https://github.com/globaleaks/Tor2web-3.0/wiki/Contribute-to-the-project)
+* [Contribute](https://github.com/globaleaks/Tor2web/blob/master/CONTRIBUTING.md)
