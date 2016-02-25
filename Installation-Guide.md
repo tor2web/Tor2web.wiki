@@ -123,7 +123,7 @@ Apply patch for Tor socks errors (https://trac.torproject.org/projects/tor/ticke
 
 The patch can be installed as follow:
 
-    wget -O patch_hs.patch 'https://gitweb.torproject.org/user/art/tor.git/patch/?id=f6d3dc3d9e0e70f2c553ce254b49630bd98910e9'
+    wget -O patch_hs.patch 'https://github.com/globaleaks/Tor2web/blob/397c8cea8afb3daa3a041626fc4ee46e4d07345d/contrib/torpatch'
 
     patch -p1 < patch_hs.patch
 
