@@ -150,7 +150,8 @@ Et voilà, tor it's now ready for Tor2web.
 ## Configure Tor2web
 Now that Tor2web is installed you need to configure it by creating a conf file at path /etc/tor2web.conf.
 
-A skeleton for the configuration file can be found at /etc/tor2web.conf.example.
+A skeleton for the configuration file can be found at /usr/share/tor2web/data/conf/tor2web-default.conf
+
 To understand how to edit the configuration file please take care of the comments inside of the example file and of the indication on the reference guide available here https://github.com/globaleaks/Tor2web/wiki/Configuring-tor2web
 
 In addition you will need to install and configure tor2web ssl certificates, intermediate certificates and keys inside /home/tor2web/certs directory.
