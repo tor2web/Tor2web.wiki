@@ -171,8 +171,7 @@ The configuration directive to setup the TLS/SSL certificates are the following:
 
 Please, be sure to load the SSL/TLS intermediate certificate given by your CA, or many browser will gives our bad security warning when connecting.
 
-Create DH seed file (required for PFS enabled DHE SSL ciphers)
-Follow this step only if you are setupping on Ubuntu <= 14.04
+If you are installing on Ubuntu <= 14.04 uou need to issue also the following command required for PFS enabled DHE SSL ciphers:
 
     cd /home/tor2web/certs/
     openssl dhparam -out tor2web-dh.pem 2048
