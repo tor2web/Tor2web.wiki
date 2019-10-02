@@ -6,7 +6,7 @@ The requirements to setup a Tor2web node are as follow:
 * A Domain Name (you can use your own)
 * DNS Servers
 * Wildcard digital certificate
-* Ubuntu/Debian Linux Server 
+* Debian/Debian Linux Server 
 * Public IP address with available free TCP port 80 and 443
 
 # Architectures
@@ -36,102 +36,6 @@ All the cluster of servers around a domain/certificate couple, are aware of the 
 This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web/issues/24 
 
 # Operating system
-
-**TODO**: Notes on installation on different operating systems with description of the main needed packages.
-
-# Install Preliminary Utilities
-
-    mkdir ~/tor2web-buildenv
-    cd ~/tor2web-buildenv
-
-    sudo apt-get update && apt-get upgrade
-    sudo apt-get install python-software-properties python-pip python-dev build-essential wget vim libffi-dev
-
-# Install Tor
-
-## Build Tor with Tor2web mode and some patches
-
-In order to improve Tor2web performance and fix certain specific Tor2web issues it's important to rebuild tor.
-Note that this custom Tor build must not be used for anything different from Tor2web due to the fact that it does not provide anonymity.
-
-This build procedure expect to work on an debian or ubuntu system and it's based on standard howto https://www.torproject.org/docs/debian on section "Building Tor from Source".
-
-    sudo vim /etc/apt/sources.list
-    deb http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
-    deb-src http://deb.torproject.org/torproject.org +DISTRIBUTION+ main
-
-Apply vim regexp to substitute your distribution (in this example ubuntu trusty):
-
-    :%s/\+DISTRIBUTION+/trusty/g
-
-Now setup tor's apt source pgp keys and download tor's sources:
-
-    mkdir -p ~/tor2web-buildenv/debian-packages
-    cd ~/tor2web-buildenv/debian-packages
-    gpg --keyserver keys.gnupg.net --recv 886DDD89
-    gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get install deb.torproject.org-keyring
-    sudo apt-get update
-    sudo apt-get install fakeroot devscripts
-    sudo apt-get build-dep tor
-    sudo apt-get source tor
-    cd tor-*
-
-Now we enable Tor2web mode build-time required flags:
-
-    vim debian/rules
-
-Change:
-
-    dh_auto_configure \
-            $(confflags) \
-            --prefix=/usr \
-            --mandir=\$${prefix}/share/man \
-            --infodir=\$${prefix}/share/info \
-            --localstatedir=/var \
-            --sysconfdir=/etc \
-            --disable-silent-rules \
-            --enable-gcc-warnings-advisory
-
-To:
-
-    dh_auto_configure \
-            $(confflags) \
-            --prefix=/usr \
-            --mandir=\$${prefix}/share/man \
-            --infodir=\$${prefix}/share/info \
-            --localstatedir=/var \
-            --sysconfdir=/etc \
-            --disable-silent-rules \
-            --enable-gcc-warnings-advisory \
-            --enable-tor2web-mode
-
-Apply manually a small patch to pass make check-TESTS of debian built (TODO: fix test.c error):
-
-    vim src/or/config.c
-
-Change:
-
-    V(Tor2webMode,                 BOOL,     "0"),
-
-To:
-
-    V(Tor2webMode,                 BOOL,     "1"),
-
-Now build and install the modified Tor:
-
-    debuild -rfakeroot -uc -us
-    cd ..
-    sudo dpkg -i tor*.deb
-
-Mark Tor packages to prevent automagical updates:
-
-    sudo apt-mark hold tor tor-dbg tor-geoipdb
-
-Et voilà, tor it's now ready for Tor2web.
-
-# Install and configure Tor2web
 
 ## Install Tor2web
 
