@@ -35,7 +35,7 @@ With this architecture there are many Tor2web administrators using multiple doma
 All the cluster of servers around a domain/certificate couple, are aware of the other clusters and distribute the load across various networks.
 This is the future of Tor2web, now in research, described on https://github.com/globaleaks/Tor2web/issues/24 
 
-# Operating system
+# Setup and Configuration
 
 ## Install Tor2web
 
