@@ -1,4 +1,4 @@
-#Performance tuning
+# Performance tuning
 
 The following is a set of tuning tips that could be done on Tor software, by modifying the torrc.
 
