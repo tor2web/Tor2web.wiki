@@ -6,7 +6,7 @@ Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by 
 
 Tor2web started as a concept by [Aaron Swartz](https://en.wikipedia.org/wiki/Aaron_Swartz) that has been initially implemented as a stateless apache reverse proxy module available on [github](https://github.com/aaronsw/tor2web).
 
-The project is now part of a larger project ([GlobaLeaks documentation](https://github.com/globaleaks/GlobaLeaks/wiki/)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
+The project is now part of the [GlobaLeaks](https://github.com/globaleaks/GlobaLeaks)), and is a crucial point in an architectural design aimed to make Tor hidden service easily reachable for all internet users, even if they have not installed Tor. 
 
 Tor2web 3 is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/Tor2web/blob/master/LICENSE) based on Python Twisted, Debian Packaged, with a mid-to-long term goal to become a resilient Anonymous Content Delivery Network.
 
