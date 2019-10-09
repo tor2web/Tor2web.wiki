@@ -15,7 +15,7 @@ Describe different way to implement Tor2web architectures.
 ### One domain/certificate, one node
 This is the simpler situation and it was the very early model of Tor2web 1.0 based on Apache+Privoxy hack.
 
-It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web/issues/33 and https://github.com/globaleaks/Tor2web/issues/24 ) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
+It is not used anymore, but in future (with implementation of https://github.com/globaleaks/Tor2web/issues/33 and https://github.com/globaleaks/Tor2web/issues/24) it may have a revival due to the reduced constraint in running it even without a wildcard certificate.
 
 ### One domain/certificate, many nodes
 The first and early Tor2web architecture is distributed on the basis of DNS.
@@ -66,11 +66,6 @@ The configuration directive to setup the TLS/SSL certificates are the following:
     ssl_intermediate = /home/tor2web/certs/tor2web-intermediate.pem
 
 Please, be sure to load the SSL/TLS intermediate certificate given by your CA, or many browser will gives our bad security warning when connecting.
-
-If you are installing on Ubuntu <= 14.04 uou need to issue also the following command required for PFS enabled DHE SSL ciphers:
-
-    cd /home/tor2web/certs/
-    openssl dhparam -out tor2web-dh.pem 2048
 
 ## Start Tor2web
 
